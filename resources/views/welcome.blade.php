@@ -8,9 +8,13 @@
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
+
 <body class="text-[16px]">
-@include('components.icons')
+
 <x-sections.header/>
-<x-sections.hero/>
+<main>
+    <x-sections.hero/>
+</main>
+@include('components.icons')
 </body>
 </html>
