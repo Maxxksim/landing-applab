@@ -3,6 +3,7 @@
 @import '@fontsource/poppins/500.css';
 @import '@fontsource/poppins/600.css';
 @import '@fontsource/poppins/700.css';
+@import "@fontsource/pacifico";
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
@@ -10,4 +11,41 @@
 @theme {
     --font-sans: 'Poppins', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
     'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-pacifico: "Pacifico";
+    --font-aquino: "Aquino";
+    --font-exmouth: "Exmouth";
+    --font-big-noodle-titling: "Big Noodle Titling";
+    --font-couture-bold: "Couture"
+}
+
+@font-face {
+    font-family: "Aquino";
+    src: url("../fonts/aquino.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Exmouth";
+    src: url("../fonts/exmouth.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Big Noodle Titling";
+    src: url("../fonts/big_noodle_titling.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Couture";
+    src: url("../fonts/couture-bld.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
 }
