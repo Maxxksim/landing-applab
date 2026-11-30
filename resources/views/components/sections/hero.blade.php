@@ -9,7 +9,7 @@
             <img src="{{ Vite::asset('resources/images/hero/background/figures2.png') }}"
                  class="absolute -left-[191px] bottom-[160px]  w-[788px] h-[630px] max-w-none">
         </div>
-        <div class="ml-[70px] mr-[72px]">
+        <div class="ml-[70px] mr-[72px] relative z-10">
             <x-award/>
             <h1 class="text-6xl leading-[125%] text-[#242f51] font-semibold w-[550px] mt-[24px]">Best
                 app for
