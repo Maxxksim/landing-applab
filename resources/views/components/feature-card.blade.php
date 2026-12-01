@@ -19,7 +19,7 @@
     </div>
     <div>
         <h5 class="font-semibold {{ $color['text'] }} text-[20px]">{{ $title }}</h5>
-        <div class="text-[#616368] max-w-[250px]">
+        <div class="text-[#616368] max-w-[250px] mt-[15px]">
             {{ $slot }}
         </div>
     </div>

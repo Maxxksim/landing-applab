@@ -16,6 +16,7 @@
     <x-sections.hero/>
     <x-sections.companies/>
     <x-sections.features/>
+    <x-sections.smart-jackpots/>
 </main>
 @include('components.icons')
 </body>
