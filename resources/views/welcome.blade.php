@@ -15,6 +15,7 @@
 <main>
     <x-sections.hero/>
     <x-sections.companies/>
+    <x-sections.features/>
 </main>
 @include('components.icons')
 </body>

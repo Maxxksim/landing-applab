@@ -29,7 +29,7 @@
          lg:mr-[50px] md:mt-[103px]  md:mr-[30px]  md:self-start md:mb-[66px]  drop-shadow-[0_20px_30px_rgba(36,47,81,0.25)]">
             <img class="h-full w-full object-contain"
                  src="{{ Vite::asset('resources/images/hero/phone.svg') }}"
-                 alt="AppLab in phone">
+                 alt="Manage Statistics">
         </div>
     </x-container>
 </section>
