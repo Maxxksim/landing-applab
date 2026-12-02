@@ -18,6 +18,7 @@
     <x-sections.features/>
     <x-sections.smart-jackpots/>
     <x-sections.integrations/>
+    <x-sections.advantages/>
 </main>
 @include('components.icons')
 </body>
