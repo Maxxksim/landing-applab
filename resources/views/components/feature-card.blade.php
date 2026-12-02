@@ -12,14 +12,14 @@
 @endphp
 
 <div {{ $attributes->merge(['class' => 'flex gap-[35px] items-center']) }}>
-    <div class="w-[88px] h-[88px] flex items-center justify-center rounded-full {{ $color['bg'] }} {{ $color['text'] }}">
+    <div class="min-w-[88px] min-h-[88px] flex items-center justify-center rounded-full {{ $color['bg'] }} {{ $color['text'] }}">
         <div>
             <x-icon :icon-size="$iconSize" :view-box="$viewBox" :name="$iconName" />
         </div>
     </div>
     <div>
         <h5 class="font-semibold {{ $color['text'] }} text-[20px]">{{ $title }}</h5>
-        <div class="text-[#616368] max-w-[250px] mt-[15px]">
+        <div class="text-[#616368] max-w-[270px] mt-[12px]">
             {{ $slot }}
         </div>
     </div>

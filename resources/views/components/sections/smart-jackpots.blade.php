@@ -1,5 +1,5 @@
 <div class="xlm:ml-[50px] xlm:mr-[160px] lg:ml-[50px] lg:mr-[80px]">
-    <div class="flex gap-[30px] px-[10px] mt-[15px] text-center flex-col items-center justify-center lg:mt-[133px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 xs:mt-[60px]">
+    <div class="flex gap-[30px] px-[10px] mt-[15px] text-center flex-col items-center justify-center lg:mt-[113px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 xs:mt-[60px]">
         <h3 class="font-semibold md:text-[40px] text-[28px] text-[#242f51] max-w-[430px] xlm:mr-[77px] lg:mr-[38px]">
             Smart jackpots that
             you may love this
