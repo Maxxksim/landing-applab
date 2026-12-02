@@ -15,7 +15,10 @@
     --font-aquino: "Aquino";
     --font-exmouth: "Exmouth";
     --font-big-noodle-titling: "Big Noodle Titling";
-    --font-couture-bold: "Couture"
+    --font-couture-bold: "Couture";
+    --breakpoint-xs: 23.438rem;
+    --breakpoint-xlm: 90rem;
+
 }
 
 @font-face {

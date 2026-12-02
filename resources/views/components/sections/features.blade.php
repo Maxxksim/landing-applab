@@ -1,6 +1,6 @@
 <section>
     <x-container class="flex gap-[20px] flex-col items-center lg:flex-row lg:gap-[40px] lg:items-stretch">
-        <x-features-phone class="order-2 mx-[15px] max-w-[608px] min-[1440px]:-ml-[40px] lg:ml-[40px] lg:mt-[168px] self-start lg:order-1" />
+        <x-features-phone class="order-2 mx-[15px] max-w-[608px] xlm:-ml-[40px] lg:ml-[40px] lg:mt-[168px] self-start lg:order-1" />
         <div class="flex flex-col items-center order-1 text-center mt-[50px] lg:mt-[231px] lg:order-2 lg:mr-[40px] lg:text-left lg:items-stretch md:mt-[115px]">
             <h4 class="text-[#242f51] text-4xl font-semibold max-w-[300px]">Awesome apps
                 features</h4>

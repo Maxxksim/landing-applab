@@ -10,7 +10,7 @@
                  class="absolute -left-[191px] bottom-[160px]  w-[788px] h-[630px] max-w-none">
         </div>
         <div class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
-        min-[1440px]:self-start min-[1440px]:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
+        xlm:self-start xlm:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
             <x-award/>
             <h1 class="lg:text-6xl md:text-5xl text-4xl leading-[125%] text-[#242f51] font-semibold mt-[24px]">Best
                 app for
