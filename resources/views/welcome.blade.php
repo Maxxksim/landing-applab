@@ -20,6 +20,7 @@
     <x-sections.integrations/>
     <x-sections.advantages/>
     <x-sections.ultimate-features/>
+    <x-sections.awesome-features/>
 </main>
 @include('components.icons')
 </body>
