@@ -4,12 +4,12 @@
             news your blood tests.';
 
     $colors = [
-        'app'              => ['iconBg' => 'bg-[#ffecef]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
-        'trophy'           => ['iconBg' => 'bg-[#eaf9ff]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
-        'cloud-storage'    => ['iconBg' => 'bg-[#fff6d3]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
-        'customization'    => ['iconBg' => 'bg-[#e4ffee]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
-        'ux-planning'      => ['iconBg' => 'bg-[#f4f4ff]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
-        'customer-support' => ['iconBg' => 'bg-[#fdeee4]', 'icon' => 'text-[#000000]', 'title' => 'text-[#242f51]'],
+        'app'              => ['iconBg' => 'bg-[#ffecef]'],
+        'trophy'           => ['iconBg' => 'bg-[#eaf9ff]'],
+        'cloud-storage'    => ['iconBg' => 'bg-[#fff6d3]'],
+        'customization'    => ['iconBg' => 'bg-[#e4ffee]'],
+        'ux-planning'      => ['iconBg' => 'bg-[#f4f4ff]'],
+        'customer-support' => ['iconBg' => 'bg-[#fdeee4]'],
     ];
 
     $titles = [
@@ -36,8 +36,6 @@
             </div>
         </div>
         <div class="grid gap-x-[47px] grid-cols-1 md:grid-cols-[repeat(2,max-content)] lg:grid-cols-[repeat(3,max-content)] gap-y-[70px] xlm:gap-x-[95px]  justify-center">
-
-
             @foreach ($titles as $key => $title)
                 <x-feature-card :icon-name="$key" :colors="$colors[$key]" class="flex-col text-center">
                     <x-slot:title>
