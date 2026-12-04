@@ -21,6 +21,7 @@
     <x-sections.advantages/>
     <x-sections.ultimate-features/>
     <x-sections.awesome-features/>
+    <x-sections.testimonial/>
 </main>
 @include('components.icons')
 </body>
