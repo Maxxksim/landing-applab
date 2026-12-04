@@ -14,9 +14,9 @@
                     :class="isOpened && 'relative'"
                     :aria-expanded="isOpened"
                     :aria-label="isOpened ? 'Close menu' : 'Open menu'">
-                <x-line ::class="isOpened && 'rotate-45 absolute'"/>
-                <x-line ::class="isOpened && 'opacity-0'"/>
-                <x-line ::class="isOpened && '-rotate-45 absolute'"/>
+                <x-burger-line ::class="isOpened && 'rotate-45 absolute'"/>
+                <x-burger-line ::class="isOpened && 'opacity-0'"/>
+                <x-burger-line ::class="isOpened && '-rotate-45 absolute'"/>
             </button>
         </div>
         <x-nav
