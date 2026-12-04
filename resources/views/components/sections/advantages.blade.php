@@ -23,7 +23,7 @@
 @endphp
 
 <section>
-    <div class="bg-[#e5e6e5] h-[2px] w-full mb-[35px] mt-[35px] md:mb-[70px] lg:mt-[73px] lg:mb-[141px] "></div>
+    <x-section-line class="mb-[35px] mt-[35px] md:mb-[70px] lg:mt-[73px] lg:mb-[141px] " />
     <x-container>
         <div class="flex flex-col items-center gap-[35px] text-center mb-[94px]">
             <h4 class="text-[#242f51] text-[24px] md:text-[27px] lg:text-[30px] xlm:text-4xl max-w-[450px] font-semibold">
