@@ -23,6 +23,7 @@
     <x-sections.awesome-features/>
     <x-sections.testimonial/>
     <x-sections.faq/>
+    <x-sections.download/>
 </main>
 @include('components.icons')
 </body>
