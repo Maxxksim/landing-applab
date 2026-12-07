@@ -48,7 +48,7 @@
 <section>
     <x-container max-w="max-w-[1600px]" x-data="{ slideIndex: 0, totalComments: {{ count($comments) }} }"
                  class="flex flex-col items-center lg:items-start lg:flex-row">
-        <div class="flex mt-[30px] w-full max-w-[823px] aspect-[823/520] relative lg:mt-[200px] lg:-mr-[20px] xlm:mt-[290px] ">
+        <div class="flex mt-[30px] w-full max-w-[823px] aspect-[823/520] relative lg:mt-[200px] lg:-mr-[20px] xlm:mt-[231px] ">
             <div class="w-full max-w-[823px] self-end">
                 <img src="{{ Vite::asset('resources/images/testimonial/world-map.png') }}"
                      alt="World map"
@@ -69,7 +69,7 @@
             <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
-        <div class="min-w-0 w-full mt-[30px] xlm:mr-[100px] lxm:mt-[153px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px]">
+        <div class="relative max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:text-left lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px] ">
             <x-h4 class="max-w-[483px]">Meet Client Satisfaction
                 by using product
             </x-h4>
@@ -79,51 +79,49 @@
             </x-sub-heading>
 
 
-            <div class="relative w-full max-w-[600px] flex flex-col items-center">
-                <div class="w-full mt-[21px] max-w-[569px] overflow-hidden lxm:mt-[43px]">
-                    <div class="flex transition-transform duration-500 ease-out -translate-x-[calc(var(--slideIndex)*100%)]"
-                         :style="{ '--slideIndex': slideIndex }">
-                        @foreach($comments as $comment)
-                            <div class="grow-0 shrink-0 basis-full flex flex-col items-center">
-                                <div class="flex gap-[9px]">
-                                    @for($i = 0; $i < $comment['mark']; $i++)
-                                        <x-icon name="star" view-box="0 0 22 21"
-                                                class="w-[22px] h-[21px] text-[#ffcc00]"/>
-                                    @endfor
-                                    @for($i = 0; $i < $maxMark - $comment['mark']; $i++)
-                                        <x-icon name="star" view-box="0 0 22 21"
-                                                class="w-[22px] h-[21px] text-gray-700"/>
-                                    @endfor
+            <div class="w-full mt-[21px] max-w-[569px]  overflow-hidden lxm:mt-[43px]">
+                <div class="flex transition-transform duration-500 ease-out -translate-x-[calc(var(--slideIndex)*100%)]"
+                     :style="{ '--slideIndex': slideIndex }">
+                    @foreach($comments as $comment)
+                        <div class="grow-0 shrink-0 basis-full flex flex-col items-center lg:items-stretch">
+                            <div class="flex gap-[9px]">
+                                @for($i = 0; $i < $comment['mark']; $i++)
+                                    <x-icon name="star" view-box="0 0 22 21"
+                                            class="w-[22px] h-[21px] text-[#ffcc00]"/>
+                                @endfor
+                                @for($i = 0; $i < $maxMark - $comment['mark']; $i++)
+                                    <x-icon name="star" view-box="0 0 22 21"
+                                            class="w-[22px] h-[21px] text-gray-700"/>
+                                @endfor
+                            </div>
+                            <div class="text-xl text-[#242f51] font-semibold mt-[15px] xlm:mt-[29px] ">
+                                {{ $comment['title'] }}
+                            </div>
+                            <div lang="en"
+                                 class="max-w-[569px] hyphens-auto text-base text-[#616368] mb-[30px] mt-[16px] xlm:mt-[32px] xlm:mb-[50px]">
+                                {{ $comment['text'] }}
+                            </div>
+                            <div class="flex gap-[30px] items-center  md:self-start mt-auto">
+                                <div class="max-w-[91px] max-h-[91px]">
+                                    <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">
                                 </div>
-                                <div class="text-xl text-[#242f51] font-semibold mt-[15px] xlm:mt-[29px] ">
-                                    {{ $comment['title'] }}
-                                </div>
-                                <div lang="en"
-                                     class="max-w-[569px] hyphens-auto text-base text-[#616368] mt-[16px] xlm:mt-[32px]">
-                                    {{ $comment['text'] }}
-                                </div>
-                                <div class="flex gap-[30px] items-center mt-[30px] md:self-start xlm:mt-[60px] ">
-                                    <div class="max-w-[91px] max-h-[91px]">
-                                        <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">
-                                    </div>
-                                    <div class="flex flex-col text-lg gap-[7px] lxm:gap-[15px]">
-                                        <div class="font-semibold text-[#242f51]">{{ $comment['author']['name'] }}</div>
-                                        <div class="text-[#616368]">{{ $comment['author']['description'] }}</div>
-                                    </div>
+                                <div class="flex flex-col text-lg gap-[7px] lxm:gap-[15px]">
+                                    <div class="font-semibold text-[#242f51]">{{ $comment['author']['name'] }}</div>
+                                    <div class="text-[#616368]">{{ $comment['author']['description'] }}</div>
                                 </div>
                             </div>
-                        @endforeach
-                    </div>
+                        </div>
+                    @endforeach
                 </div>
-                <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute">
-                    <div class="flex gap-[10px] max-h-[50px] items-center">
-                        <x-arrow-button ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
-                                        class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
-                        <div class="h-[25px] w-[1px] bg-[#e7e7e7]"></div>
-                        <x-arrow-button
-                                ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
-                                @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>
-                    </div>
+            </div>
+            <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute self-center">
+                <div class="flex gap-[10px] max-h-[50px] items-center">
+                    <x-arrow-button ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
+                                    class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
+                    <div class="h-[25px] w-[1px] bg-[#e7e7e7]"></div>
+                    <x-arrow-button
+                            ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
+                            @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>
                 </div>
             </div>
         </div>
