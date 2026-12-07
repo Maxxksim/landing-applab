@@ -13,27 +13,28 @@
             ],
         ],
         [
-            'mark' => 3,
-            'title' => 'User friendly & Customizable',
-            'text' => 'Bring to the table win-win survival strategies to ensure proactive domination.
-             At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution.
-             User generated content in real-time will have multiple touchpoints for offshoring.',
+            'mark' => 4,
+            'title' => 'Simple & Powerful',
+            'text' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+             Proin finibus quam non ex rhoncus aliquam. Nam eu sem tristique, auctor ipsum venenatis, varius urna.
+             Nunc viverra est at metus vulputate maximus nec at turpis. Cras lobortis mi sit amet arcu auctor fringilla. Donec porttitor fermentum ultrices.
+             Phasellus condimentum justo tortor.',
             'author' => [
                 'image' => 'resources/images/testimonial/client6.png',
-                'name' => 'Zoltan Nemeth',
-                'description' => 'CEO of Pixler Lab',
+                'name' => 'Kellan Wilkerson',
+                'description' => 'Developer of Pixler Lab',
             ],
         ],
                 [
-            'mark' => 1,
-            'title' => 'User friendly & Customizable',
-            'text' => 'Bring to the table win-win survival strategies to ensure proactive domination.
-             At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution.
-             User generated content in real-time will have multiple touchpoints for offshoring.',
+            'mark' => 4,
+            'title' => 'Beautiful & Practical',
+            'text' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent vulputate dui id purus placerat, vitae sodales turpis porttitor.
+             Nullam condimentum nibh sit amet nibh fermentum, vitae facilisis arcu maximus. Donec eget imperdiet augue.
+             Etiam porta dictum odio a cursus. Suspendisse a sem ac diam maximus porta sed et tortor. Ut.',
             'author' => [
                 'image' => 'resources/images/testimonial/client3.png',
-                'name' => 'Zoltan Nemeth',
-                'description' => 'CEO of Pixler Lab',
+                'name' => 'Brielle Travis',
+                'description' => 'PM of Pixler Lab',
             ],
         ],
     ];
@@ -41,37 +42,45 @@
     $activeBtn = 'bg-[#eff3f8] text-[#2500f9] cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-[0_0_15px_rgba(0,0,0,0.15)] focus-visible:shadow-[0_0_15px_rgba(0,0,0,0.15)]';
     $notActiveBtn = 'pointer-events-none text-[#dee1e6]';
     $maxMark = 5;
+    $clientPicture = 'object-contain absolute';
 @endphp
 
 <section>
     <x-container max-w="max-w-[1600px]" x-data="{ slideIndex: 0, totalComments: {{ count($comments) }} }"
                  class="flex items-start">
-        <div class="flex mt-[290px] -mr-[20px] border-2 max-w-[823px] aspect-[823/520]">
-            <div class="w-full max-w-[823px] self-end border-2">
+        <div class="flex mt-[200px] -mr-[20px] w-full max-w-[823px] aspect-[823/520] relative lxm:mt-[290px]">
+            <div class="w-full max-w-[823px] self-end">
                 <img src="{{ Vite::asset('resources/images/testimonial/world-map.png') }}"
                      alt="World map"
                      class="w-full max-w-[823px] aspect-[823/502] object-contain">
             </div>
-            <img src="{{ Vite::asset('resources/images/testimonial/client1.png') }}" alt="Client" class="w-[397px] h-[266px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client2.png') }}" alt="Client" class="w-[161px] h-[108px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client3.png') }}" alt="Client" class="w-[149px] h-[99px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client4.png') }}" alt="Client" class="w-[299px] h-[199px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt="Client" class="w-[241px] h-[160px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt="Client" class="w-[286px] h-[166px] object-contain">
-            <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client" class="w-[208px] h-[138px] object-contain">
+            <img src="{{ Vite::asset('resources/images/testimonial/client1.png') }}" alt="Client"
+                 class="w-[7.29%] aspect-square {{ $clientPicture }} left-[4.98%] top-[20.38%]">
+            <img src="{{ Vite::asset('resources/images/testimonial/client2.png') }}" alt="Client"
+                 class="w-[8.63%] aspect-square {{ $clientPicture }} left-[31.71%] top-0">
+            <img src="{{ Vite::asset('resources/images/testimonial/client3.png') }}" alt="Client"
+                 class="w-[7.05%] aspect-square {{ $clientPicture }} left-[74.24%] top-[8.85%]">
+            <img src="{{ Vite::asset('resources/images/testimonial/client4.png') }}" alt="Client"
+                 class="w-[12.39%] aspect-square {{ $clientPicture }} left-[7.9%] top-[46.35%]">
+            <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt="Client"
+                 class="w-[12.64%] aspect-square {{ $clientPicture }} left-[30.13%] top-[36.54%]">
+            <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt="Client"
+                 class="w-[10.09%] aspect-square {{ $clientPicture }} left-[58.57%] top-[52.88%]">
+            <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
+                 class="w-[15.92%] aspect-square {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
-        <div>
+        <div class="mt-[76px] mr-[50px] lxm:mr-[100px] lxm:mt-[153px]">
             <div>
-                <x-h3 class="max-w-[483px] mt-[153px]">Meet Client Satisfaction
+                <x-h4 class="max-w-[483px]">Meet Client Satisfaction
                     by using product
-                </x-h3>
-                <x-sub-heading class="max-w-[474px] mt-[28px]">The rise of mobile devices transforms the way we consume.
+                </x-h4>
+                <x-sub-heading class="max-w-[474px] mt-[14px] lxm:mt-[28px]">The rise of mobile devices transforms the way we consume.
                     elevant channels such as Facebook.
                 </x-sub-heading>
             </div>
 
             <div class="relative max-w-[600px]">
-                <div class="mt-[43px] max-w-[569px] overflow-hidden">
+                <div class="mt-[21px] max-w-[569px] overflow-hidden lxm:mt-[43px]">
                     <div class="flex transition-transform duration-500 ease-out -translate-x-[calc(var(--slideIndex)*100%)]"
                          :style="{ '--slideIndex': slideIndex }">
                         @foreach($comments as $comment)
@@ -86,17 +95,17 @@
                                                 class="w-[22px] h-[21px] text-gray-700"/>
                                     @endfor
                                 </div>
-                                <div class="text-xl text-[#242f51] mt-[29px] font-semibold">
+                                <div class="text-xl text-[#242f51] font-semibold mt-[15px] lxm:mt-[29px] ">
                                     {{ $comment['title'] }}
                                 </div>
-                                <div lang="en" class="max-w-[569px] hyphens-auto text-base mt-[32px] text-[#616368]">
+                                <div lang="en" class="max-w-[569px] hyphens-auto text-base text-[#616368] mt-[16px] xlm:mt-[32px]">
                                     {{ $comment['text'] }}
                                 </div>
-                                <div class="flex gap-[30px] items-center mt-[60px] ">
+                                <div class="flex gap-[30px] items-center mt-[30px] lxm:mt-[60px]">
                                     <div class="max-w-[91px] max-h-[91px]">
                                         <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">
                                     </div>
-                                    <div class="flex flex-col gap-[15px] text-lg">
+                                    <div class="flex flex-col text-lg gap-[7px] lxm:gap-[15px]">
                                         <div class="font-semibold text-[#242f51]">{{ $comment['author']['name'] }}</div>
                                         <div class="text-[#616368]">{{ $comment['author']['description'] }}</div>
                                     </div>
