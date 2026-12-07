@@ -42,7 +42,7 @@
     $activeBtn = 'bg-[#eff3f8] text-[#2500f9] cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-[0_0_15px_rgba(0,0,0,0.15)] focus-visible:shadow-[0_0_15px_rgba(0,0,0,0.15)]';
     $notActiveBtn = 'pointer-events-none text-[#dee1e6]';
     $maxMark = 5;
-    $clientPicture = 'object-contain absolute';
+    $clientPicture = 'aspect-square object-contain absolute';
 @endphp
 
 <section>
@@ -55,19 +55,19 @@
                      class="w-full max-w-[823px] aspect-[823/502] object-contain">
             </div>
             <img src="{{ Vite::asset('resources/images/testimonial/client1.png') }}" alt="Client"
-                 class="w-[7.29%] aspect-square {{ $clientPicture }} left-[4.98%] top-[20.38%]">
+                 class="w-[7.29%] {{ $clientPicture }} left-[4.98%] top-[20.38%]">
             <img src="{{ Vite::asset('resources/images/testimonial/client2.png') }}" alt="Client"
-                 class="w-[8.63%] aspect-square {{ $clientPicture }} left-[31.71%] top-0">
+                 class="w-[8.63%]  {{ $clientPicture }} left-[31.71%] top-0">
             <img src="{{ Vite::asset('resources/images/testimonial/client3.png') }}" alt="Client"
-                 class="w-[7.05%] aspect-square {{ $clientPicture }} left-[74.24%] top-[8.85%]">
+                 class="w-[7.05%]  {{ $clientPicture }} left-[74.24%] top-[8.85%]">
             <img src="{{ Vite::asset('resources/images/testimonial/client4.png') }}" alt="Client"
-                 class="w-[12.39%] aspect-square {{ $clientPicture }} left-[7.9%] top-[46.35%]">
+                 class="w-[12.39%]  {{ $clientPicture }} left-[7.9%] top-[46.35%]">
             <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt="Client"
-                 class="w-[12.64%] aspect-square {{ $clientPicture }} left-[30.13%] top-[36.54%]">
+                 class="w-[12.64%]  {{ $clientPicture }} left-[30.13%] top-[36.54%]">
             <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt="Client"
-                 class="w-[10.09%] aspect-square {{ $clientPicture }} left-[58.57%] top-[52.88%]">
+                 class="w-[10.09%]  {{ $clientPicture }} left-[58.57%] top-[52.88%]">
             <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
-                 class="w-[15.92%] aspect-square {{ $clientPicture }} left-[28.43%] bottom-0">
+                 class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
         <div class="min-w-0 w-full mt-[30px] xlm:mr-[100px] lxm:mt-[153px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px]">
             <x-h4 class="max-w-[483px]">Meet Client Satisfaction
