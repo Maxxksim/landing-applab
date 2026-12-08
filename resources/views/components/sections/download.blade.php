@@ -21,7 +21,7 @@
                 </button>
             </div>
         </div>
-        <div class="lg:absolute bg-[url('../images/download/background.svg')] max-w-[844px] aspect-[844/472] -right-[9px]
+        <div class="-mb-[min(60px,7.11%)] lg:mb-0 lg:absolute bg-[url('../images/download/background.svg')] max-w-[844px] aspect-[844/472] -right-[9px]
          bottom-0 w-full bg-contain bg-center bg-no-repeat">
         </div>
     </x-container>

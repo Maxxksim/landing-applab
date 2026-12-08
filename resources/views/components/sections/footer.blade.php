@@ -1,4 +1,4 @@
-<footer class="bg-[#09142e]">
+<footer class="bg-[#09142e] lg:-mt-[60px]">
     <x-container class="flex flex-col items-center">
         <x-logo variant="footer" class="mt-[23px] xs:mt-[57px] md:mt-[115px]"/>
         <x-nav class="text-white mt-[26px] md:mt-[52px] flex flex-col md:flex-row"/>
