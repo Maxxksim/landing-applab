@@ -29,7 +29,7 @@
 
 <section>
     <x-container class="flex flex-col items-center text-center">
-        <x-h3 class="mt-[47px] md:mt-[95px] lg:mt-[190px]">Frequently asked questions</x-h3>
+        <x-h3 id="faq" class="mt-[47px] md:mt-[95px] lg:mt-[190px]">Frequently asked questions</x-h3>
         <x-sub-heading class="max-w-[635px] mt-[33px]">The rise of mobile devices transforms the way we consume
             information entirely
             and the world's most relevant channels such as Facebook.

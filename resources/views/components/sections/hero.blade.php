@@ -9,7 +9,7 @@
             <img src="{{ Vite::asset('resources/images/hero/background/figures2.png') }}"
                  class="absolute -left-[191px] bottom-[160px]  w-[788px] h-[630px] max-w-none">
         </div>
-        <div class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
+        <div id="home" class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
         xlm:self-start xlm:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
             <div class="flex items-center max-w-[362px] h-[35px] w-full rounded-[18px] bg-[#e2eaed] gap-[9px]">
                 <div class="w-[39px] h-[35px] bg-[#feaa25] rounded-[17px] flex justify-center items-center">

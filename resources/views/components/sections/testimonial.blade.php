@@ -69,7 +69,7 @@
             <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
-        <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
+        <div id="testimonial" class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
             <x-h4 class="max-w-[483px]">Meet Client Satisfaction
                 by using product
             </x-h4>

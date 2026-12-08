@@ -48,7 +48,7 @@
                      alt="Smart Search">
             </div>
         </div>
-        <div class="flex flex-col items-center text-center lg:order-none lg:mt-[220px] lg:mr-[40px] lg:text-left lg:items-stretch lg:mt-[115px]">
+        <div id="key-features" class="flex flex-col items-center text-center lg:order-none lg:mt-[220px] lg:mr-[40px] lg:text-left lg:items-stretch lg:mt-[115px]">
             <h4 class="text-[#242f51] text-4xl font-semibold max-w-[300px]">Awesome apps
                 features</h4>
             <div class="text-[#616368] text-base max-w-[450px] mt-[25px] lg:w-[450px]">

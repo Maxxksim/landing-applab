@@ -1,4 +1,4 @@
-<header x-data="{ isOpened: false }" class="absolute top-0 left-0 z-50 w-full">
+<header x-data="{ isOpened: false }" @menu-closing="isOpened = false" class="absolute top-0 left-0 z-50 w-full">
     <div
             x-show="isOpened"
             x-transition.opacity.duration.300ms
