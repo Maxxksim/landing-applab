@@ -1,7 +1,5 @@
 @props([
-    'iconName',
-    'title',
-    'colors' => [],
+    'feature',
     'iconSize' => 'w-[58px] h-[58px]',
     'viewBox' => '0 0 58 58',
 ])
@@ -11,7 +9,7 @@
         'iconBg' => 'bg-[#000000]',
         'icon'   => 'text-[#000000]',
         'title'  => 'text-[#242f51]',
-    ], $colors);
+    ], $feature['colors'] ?? []);
 @endphp
 
 <div {{ $attributes->merge(['class' => 'flex gap-[35px] items-center']) }}>
@@ -20,13 +18,13 @@
     {{ $colors['icon'] }}
     ">
         <div>
-            <x-icon :icon-size="$iconSize" :view-box="$viewBox" :name="$iconName"/>
+            <x-icon :icon-size="$iconSize" :view-box="$viewBox" :name="$feature['icon']"/>
         </div>
     </div>
     <div>
-        <h5 class="font-semibold {{ $colors['title'] }} text-[20px]">{{ $title }}</h5>
+        <h5 class="font-semibold {{ $colors['title'] }} text-[20px]">{{ $feature['title'] }}</h5>
         <div class="text-[#616368] max-w-[270px] mt-[12px]">
-            {{ $slot }}
+            {{ $feature['text'] }}
         </div>
     </div>
 </div>

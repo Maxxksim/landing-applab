@@ -1,9 +1,32 @@
 @php
+    $text = 'Get your blood tests delivered at home collect a sample from the news your blood tests.';
     $colors = [
         'performance' => ['iconBg' => 'bg-[#ffecef]', 'icon' => 'text-[#f55767]', 'title' => 'text-[#f55767]'],
         'prototyping' => ['iconBg' => 'bg-[#f4f4ff]', 'icon' => 'text-[#2563ff]', 'title' => 'text-[#2563ff]'],
         'vector' => ['iconBg' => 'bg-[#e4ffee]', 'icon' => 'text-[#40975f]', 'title' => 'text-[#40975f]'],
-];
+    ];
+
+    $features = [
+        [
+            'icon' => 'speed',
+            'title' => 'Fast Performance',
+            'text' => $text,
+            'colors' => $colors['performance'],
+        ],
+        [
+            'icon' => 'prototyping',
+            'title' => 'Prototyping',
+            'text' => $text,
+            'colors' => $colors['prototyping'],
+        ],
+        [
+            'icon' => 'vector',
+            'title' => 'Vector Editing',
+            'text' => $text,
+            'colors' => $colors['vector'],
+        ],
+    ];
+
 @endphp
 
 
@@ -33,30 +56,9 @@
                 managing your personal budgets.
             </div>
             <div class="flex flex-col gap-[52px] md:mt-[80px] mt-[46px] items-center lg:items-stretch">
-                <x-feature-card icon-name="speed" :colors="$colors['performance']" class="md:flex-row flex-col">
-                    <x-slot:title>
-                        Fast Performance
-                    </x-slot:title>
-                    Get your blood tests delivered at
-                    home collect a sample from the
-                    news your blood tests.
-                </x-feature-card>
-                <x-feature-card icon-name="prototyping" :colors="$colors['prototyping']" class="md:flex-row flex-col">
-                    <x-slot:title>
-                        Prototyping
-                    </x-slot:title>
-                    Get your blood tests delivered at
-                    home collect a sample from the
-                    news your blood tests.
-                </x-feature-card>
-                <x-feature-card icon-name="vector" :colors="$colors['vector']" class="md:flex-row flex-col">
-                    <x-slot:title>
-                        Vector Editing
-                    </x-slot:title>
-                    Get your blood tests delivered at
-                    home collect a sample from the
-                    news your blood tests.
-                </x-feature-card>
+                @foreach($features as $feature)
+                    <x-feature-card :feature="$feature" class="md:flex-row flex-col"/>
+                @endforeach
             </div>
         </div>
     </x-container>

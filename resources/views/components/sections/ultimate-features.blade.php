@@ -1,20 +1,31 @@
 @php
-    $subTitle = 'Get your blood tests delivered at
-            home collect a sample from the
-            news your blood tests.';
+    $text = 'Get your blood tests delivered at home collect a sample from the news your blood tests.';
 
-    $colors = [
-        'app'              => ['iconBg' => 'bg-[#ffecef]'],
-        'ux-planning'      => ['iconBg' => 'bg-[#e4ffee]'],
-        'cloud-storage'    => ['iconBg' => 'bg-[#fff6d3]'],
-        'customer-support' => ['iconBg' => 'bg-[#f4f4ff]'],
-    ];
-
-    $titles = [
-        'app'              => 'App Development',
-        'ux-planning'      => 'UX Planning',
-        'cloud-storage'    => 'Cloud Storage',
-        'customer-support' => 'Customer Support',
+    $features = [
+        [
+            'icon' => 'app',
+            'title' => 'App Development',
+            'text' => $text,
+            'colors' => ['iconBg' => 'bg-[#ffecef]'],
+        ],
+        [
+            'icon' => 'ux-planning',
+            'title' => 'UX Planning',
+            'text' => $text,
+            'colors' => ['iconBg' => 'bg-[#e4ffee]'],
+        ],
+        [
+            'icon' => 'cloud-storage',
+            'title' => 'Cloud Storage',
+            'text' => $text,
+            'colors' => ['iconBg' => 'bg-[#fff6d3]'],
+        ],
+        [
+            'icon' => 'customer-support',
+            'title' => 'Customer Support',
+            'text' => $text,
+            'colors' => ['iconBg' => 'bg-[#f4f4ff]'],
+        ],
     ];
 @endphp
 
@@ -31,16 +42,12 @@
             </div>
 
 
-            <div class="grid grid-cols-[repeat(1,max-content)] justify-center content-center md:grid-cols-[repeat(2,max-content)]
-                gap-y-[60px] gap-x-[25px] mt-[64px] xlm:gap-x-[95px]">
-                @foreach ($titles as $key => $title)
-                    <x-feature-card :icon-name="$key" :colors="$colors[$key]"
-                                    class="flex-col text-center items-center lg:items-start lg:text-left">
-                        <x-slot:title>
-                            {{ $title }}
-                        </x-slot:title>
-                        {{ $subTitle }}
-                    </x-feature-card>
+            <div class="grid grid-cols-[repeat(1,max-content)] justify-center content-center gap-y-[60px] gap-x-[25px] mt-[64px]
+             md:grid-cols-[repeat(2,max-content)] xlm:gap-x-[95px]">
+
+                @foreach ($features as $feature)
+                    <x-feature-card :feature="$feature"
+                                    class="flex-col text-center items-center lg:items-start lg:text-left"/>
                 @endforeach
             </div>
 
