@@ -11,8 +11,8 @@
                 bg-[url('../images/hero/background/figures2.png')]
                 bg-[length:100%_100%]"></div>
     <x-container class="relative flex flex-col items-center md:flex-row">
-        <div id="home" class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
-        xlm:self-start xlm:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
+        <div id="home" class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[150px]
+        md:ml-[30px] md:mr-[55px] md:text-left md:block xlm:self-start lg:mr-[110px] lg:ml-[70px] xlm:mt-[396px]">
 
             <div class="flex items-center max-w-[280px] h-[35px] w-full rounded-[18px] bg-[#e2eaed]
             gap-[9px] md:min-w-[335px] lg:max-w-[362px]">
@@ -29,10 +29,10 @@
                     Best app for your modern lifestyle
                 </h1>
             </x-heading>
-            <div class="lg:text-lg text-sm max-w-[450px] leading-[155%] text-[#616368] mt-[12px]">
+            <x-sub-heading class="max-w-[450px] leading-[155%] mt-[12px]">
                 Increase productivity with a simple to-do app. app for
                 managing your personal budgets.
-            </div>
+            </x-sub-heading>
             <div class="flex items-center md:gap-[27px] gap-[13px] mt-[40px]">
                 <x-button>Try for free</x-button>
                 <x-link class="text-[#2500f9] text-base text-center">Watch demo video</x-link>

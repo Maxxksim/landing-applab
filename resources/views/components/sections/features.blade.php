@@ -31,8 +31,8 @@
 
 
 <section>
-    <x-container class="flex flex-col items-center lg:flex-row lg:gap-[18px] lg:items-stretch">
-        <div class="max-w-fit w-full mt-[20px] lg:mx-0 lg:ml-[40px] lg:mt-[168px] lg:self-start">
+    <x-container max-w="max-w-[1330px]" class="flex flex-col items-center lg:flex-row lg:items-stretch lg:gap-[37px]">
+        <div class="max-w-fit w-full mt-[20px] lg:ml-[25px] lg:mx-0 lg:mt-[168px] lg:self-start xlm:ml-0">
             <div class="relative w-full max-w-[608px] aspect-[672/839]">
                 <div class="absolute top-[23.84%] -left-[0.658%] w-full aspect-[608/576] bg-no-repeat bg-contain
                 bg-[url('/resources/images/features/ellipse1.svg')]"></div>
@@ -49,7 +49,8 @@
             </div>
         </div>
         <div id="key-features"
-             class="flex flex-col items-center text-center lg:order-none lg:mt-[220px] lg:mr-[40px] lg:text-left lg:items-stretch lg:mt-[115px]">
+             class="flex flex-col items-center text-center
+             lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch lg:mt-[115px] xlm:mr-[40px]">
             <x-h4 class="max-w-[300px]">
                 Awesome apps features
             </x-h4>
@@ -57,7 +58,7 @@
                 Increase productivity with a simple to-do app. app for
                 managing your personal budgets.
             </x-sub-heading>
-            <div class="flex flex-col gap-[52px] md:mt-[80px] mt-[46px] items-center lg:items-stretch">
+            <div class="flex flex-col items-center  gap-[52px] md:mt-[80px] mt-[46px] lg:items-stretch">
                 @foreach($features as $feature)
                     <x-feature-card :feature="$feature" class="md:flex-row flex-col"/>
                 @endforeach

@@ -5,7 +5,7 @@
 
 <section>
     <x-container class="flex flex-col items-center text-center" x-data="{ paymentPeriod: 'monthly' }">
-        <x-h4 id="pricing" class="max-w-[571px] mt-[50px] lg:mt-[174px]">Get awesome features, without
+        <x-h4 id="pricing" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
             extra charges
         </x-h4>
         <x-sub-heading class="max-w-[634px] mt-[33px]">
