@@ -34,7 +34,7 @@
             information entirely
             and the world's most relevant channels such as Facebook.
         </x-sub-heading>
-        <div x-data="{ activeCard: 0 }" class="flex flex-col gap-[10px] max-w-[945px] mt-[33px] w-full lg:mt-[66px]">
+        <div x-data="{ activeCard: 0 }" class="flex flex-col gap-[10px] max-w-[945px] mt-[33px] w-full lg:mt-[66px] lg:px-[58px] xlm:px-0">
             @foreach($questions as $cardIndex => $question)
                 <x-faq-card :question="$question" :card-index="$cardIndex"/>
             @endforeach
