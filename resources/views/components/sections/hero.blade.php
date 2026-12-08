@@ -29,7 +29,7 @@
             </div>
             <div class="flex items-center md:gap-[27px] gap-[13px] mt-[40px]">
                 <x-button>Try for free</x-button>
-                <x-link href="#" class="text-[#2500f9] text-base">Watch demo video</x-link>
+                <x-link class="text-[#2500f9] text-base text-center">Watch demo video</x-link>
             </div>
         </div>
         <div class="flex justify-center items-center w-full max-w-[363px] aspect-[363/730] mb-[10px] mr-0 mt-[30px] lg:mt-[206px]
