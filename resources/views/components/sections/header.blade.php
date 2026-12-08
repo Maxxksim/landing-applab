@@ -20,7 +20,7 @@
             </button>
         </div>
         <x-nav  x-cloak
-                class="md:ml-auto md:border-0"
+                class="md:ml-auto md:border-0 md:flex"
                 ::class="isOpened
             ? 'flex flex-col absolute z-50 top-[150px] inset-x-4 rounded-md border border-[#242f51] bg-[#fcae61] p-6 md:static md:flex-row md:w-auto md:bg-transparent md:p-0'
             : 'hidden'"/>

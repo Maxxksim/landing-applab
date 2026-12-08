@@ -25,6 +25,7 @@
     <x-sections.faq/>
     <x-sections.download/>
 </main>
+<x-sections.footer/>
 @include('components.icons')
 </body>
 </html>

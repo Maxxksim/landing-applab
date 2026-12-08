@@ -4,6 +4,7 @@
     $variants= [
         'primary' => 'hover:text-pink-500 focus-visible:text-text-pink-500 md:hover:text-[#fcae61] focus-visible:text-[#fcae61]',
         'secondary' => 'text-[#2500f9] hover:underline focus-visible:underline',
+        'social' => 'hover:text-white focus-visible:text-white'
         ];
 @endphp
 
