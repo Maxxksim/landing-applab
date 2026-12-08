@@ -20,7 +20,7 @@
     <x-sections.integrations/>
     <x-sections.advantages/>
     <x-sections.ultimate-features/>
-    <x-sections.awesome-features/>
+    <x-sections.pricing/>
     <x-sections.testimonial/>
     <x-sections.faq/>
     <x-sections.download/>
