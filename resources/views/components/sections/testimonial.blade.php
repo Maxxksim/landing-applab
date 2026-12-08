@@ -79,7 +79,7 @@
             </x-sub-heading>
 
 
-            <div class="w-full mt-[21px] max-w-[569px] overflow-hidden lxm:mt-[43px]">
+            <div class="w-full mt-[21px] max-w-[569px] overflow-hidden xlm:mt-[43px]">
                 <div class="flex transition-transform duration-500 ease-out -translate-x-[calc(var(--slideIndex)*100%)]"
                      :style="{ '--slideIndex': slideIndex }">
                     @foreach($comments as $comment)
@@ -105,7 +105,7 @@
                                 <div class="max-w-[91px] max-h-[91px]">
                                     <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">
                                 </div>
-                                <div class="flex flex-col text-lg gap-[7px] lxm:gap-[15px]">
+                                <div class="flex flex-col text-lg gap-[7px] xlm:gap-[15px]">
                                     <div class="font-semibold text-[#242f51]">{{ $comment['author']['name'] }}</div>
                                     <div class="text-[#616368]">{{ $comment['author']['description'] }}</div>
                                 </div>
@@ -116,10 +116,11 @@
             </div>
             <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute self-center">
                 <div class="flex gap-[10px] max-h-[50px] items-center">
-                    <x-arrow-button ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
+                    <x-arrow-button aria-label="Previous testimonial"
+                                    ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                                     class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
                     <div class="h-[25px] w-[1px] bg-[#e7e7e7]"></div>
-                    <x-arrow-button
+                    <x-arrow-button aria-label="Next testimonial"
                             ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                             @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>
                 </div>
