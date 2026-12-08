@@ -1,6 +1,50 @@
 @php
     $activeBtn = 'text-white font-bold';
     $notActiveBtn = 'text-[#616368]/[0.749] font-medium cursor-pointer hover:underline';
+
+    $features = [
+         'Drag & Drop Builder',
+         "1,000's of Templates",
+         'Blog Support Tools',
+         'eCommerce Store',
+    ];
+
+    $plans = [
+        [
+            'title' => 'Business Class',
+            'subTitle' => 'For small teams or office',
+            'price' => [
+                'monthly' => 0,
+                'annually' => 594,
+            ],
+            'items' => $features,
+            'button' => [
+                'monthly' => 'Start free trail',
+                'annually' => 'Subscribe now',
+                ],
+            'trialLink' => [
+                'monthly' => null,
+                'annually' => 'Or Start a month trail',
+                ],
+        ],
+        [
+            'title' => 'Pro Master',
+            'subTitle' => 'For Best opportunities',
+            'price' => [
+                'monthly' => 99,
+                'annually' => 891,
+                ],
+            'items' => $features,
+            'button' => [
+                'monthly' => 'Subscribe now',
+                'annually' => 'Subscribe now',
+            ],
+            'trialLink' => [
+                'monthly' => 'Or Start 14 days trail',
+                'annually' => 'Or Start 14 days trail',
+            ],
+        ],
+    ];
 @endphp
 
 <section>
@@ -22,10 +66,10 @@
 
             <x-button variant="switcher" class="relative z-10 flex-1 bg-transparent transition-colors duration-300"
                       @click="paymentPeriod = 'monthly'"
-                      ::class="paymentPeriod === 'monthly' ?  '{{ $activeBtn }}' : '{{ $notActiveBtn }}'">
+                      ::class="paymentPeriod === 'monthly' ? '{{ $activeBtn }}' : '{{ $notActiveBtn }}'">
                 Monthly
             </x-button>
-            <x-button variant='switcher' class="relative z-10 flex-1 bg-transparent transition-colors duration-300"
+            <x-button variant="switcher" class="relative z-10 flex-1 bg-transparent transition-colors duration-300"
                       @click="paymentPeriod = 'annually'"
                       ::class="paymentPeriod === 'annually' ? '{{ $activeBtn }}' : '{{ $notActiveBtn }}'">
                 Annually
@@ -33,26 +77,10 @@
         </div>
 
         <div class="flex w-full flex-col items-center justify-center md:items-start gap-[40px] md:flex-row">
-            <x-plan-card>
-                <x-slot:name-btn>
-                    <span x-text="paymentPeriod === 'annually' ? 'Subscribe now' : 'Start free trail'">
-                        Start free trail
-                    </span>
-                </x-slot:name-btn>
-                <x-slot:free-trial-link>
-                    <x-link x-show="paymentPeriod === 'annually'" x-cloak variant="secondary" class="mt-[8px]">Or Start
-                        a month trail
-                    </x-link>
-                </x-slot:free-trial-link>
-            </x-plan-card>
-            <x-plan-card selected-plan="pro">
-                <x-slot:name-btn>Subscribe now</x-slot:name-btn>
-                <x-slot:free-trial-link>
-                    <x-link variant="secondary" class="mt-[8px]">Or Start 14 days trail</x-link>
-                </x-slot:free-trial-link>
-            </x-plan-card>
+            @foreach($plans as $plan)
+                <x-plan-card :plan="$plan"/>
+            @endforeach
         </div>
     </x-container>
     <x-section-line class="mt-[52px] md:mt-[104px]" />
 </section>
-
