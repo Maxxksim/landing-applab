@@ -1,14 +1,16 @@
-<section class="relative overflow-hidden">
+<section class="relative overflow-clip">
     <div class="absolute inset-x-0 bottom-0 h-[245px]
                 bg-[url('../images/hero/background/city.png')]
                 bg-[length:1600px_auto] bg-[position:center_bottom] bg-repeat-x"></div>
+
+    <div class="absolute right-[105px] -bottom-[2px] w-[1600px] h-[865px]
+                bg-[url('../images/hero/background/figures1.svg')]
+                bg-[length:100%_100%]"></div>
+
+    <div class="absolute  bottom-[160px] w-[788px] h-[630px]
+                bg-[url('../images/hero/background/figures2.png')]
+                bg-[length:100%_100%]"></div>
     <x-container class="relative flex flex-col items-center md:flex-row">
-        <div class="absolute inset-0">
-            <img src="{{ Vite::asset('resources/images/hero/background/figures1.svg') }}"
-                 class="absolute -right-[89px] -bottom-[2px] w-[1600px] h-[865px] max-w-none">
-            <img src="{{ Vite::asset('resources/images/hero/background/figures2.png') }}"
-                 class="absolute -left-[191px] bottom-[160px]  w-[788px] h-[630px] max-w-none">
-        </div>
         <div id="home" class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
         xlm:self-start xlm:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
             <div class="flex items-center max-w-[362px] h-[35px] w-full rounded-[18px] bg-[#e2eaed] gap-[9px]">
