@@ -34,12 +34,12 @@
 
         <div class="flex flex-col text-center items-center lg:items-stretch lg:text-left lg:ml-[40px]">
 
-            <h4 class="text-[#242f51] font-semibold mt-[50px] text-4xl max-w-[320px] lg:mt-[196px]">Ultimate features
-                that we built</h4>
-            <div class="text-[#616368] text-base max-w-[392px] mt-[30px]">
+            <x-h4 class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
+                that we built</x-h4>
+            <x-sub-heading class="max-w-[392px] mt-[30px]">
                 The rise of mobile devices transforms the way we
                 consume information entirely.
-            </div>
+            </x-sub-heading>
 
 
             <div class="grid grid-cols-[repeat(1,max-content)] justify-center content-center gap-y-[60px] gap-x-[25px] mt-[64px]

@@ -13,7 +13,9 @@
     <x-container class="relative flex flex-col items-center md:flex-row">
         <div id="home" class="max-w-[550px] relative z-10 flex flex-col text-center items-center mt-[110px]
         xlm:self-start xlm:mt-[396px] lg:mr-[110px] lg:ml-[70px] md:ml-[30px] md:mr-[55px] md:text-left md:block">
-            <div class="flex items-center max-w-[362px] h-[35px] w-full rounded-[18px] bg-[#e2eaed] gap-[9px]">
+
+            <div class="flex items-center max-w-[280px] h-[35px] w-full rounded-[18px] bg-[#e2eaed]
+            gap-[9px] md:min-w-[335px] lg:max-w-[362px]">
                 <div class="w-[39px] h-[35px] bg-[#feaa25] rounded-[17px] flex justify-center items-center">
                     <x-icon name="check" class="w-[19px] h-[19px]"/>
                 </div>
@@ -21,10 +23,12 @@
                     #1 Editiors Choice App of 2020
                 </div>
             </div>
-            <h1 class="lg:text-6xl md:text-5xl text-4xl leading-[125%] text-[#242f51] font-semibold mt-[24px]">Best
-                app for
-                your
-                modern lifestyle</h1>
+
+            <x-heading>
+                <h1 class="text-[32px] leading-[125%] mt-[24px] md:text-[40px] lg:text-[46px] xlm:text-[60px]">
+                    Best app for your modern lifestyle
+                </h1>
+            </x-heading>
             <div class="lg:text-lg text-sm max-w-[450px] leading-[155%] text-[#616368] mt-[12px]">
                 Increase productivity with a simple to-do app. app for
                 managing your personal budgets.

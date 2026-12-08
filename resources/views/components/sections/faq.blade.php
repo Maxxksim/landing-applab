@@ -36,7 +36,7 @@
         </x-sub-heading>
         <div x-data="{ activeCard: 0 }" class="flex flex-col gap-[10px] max-w-[945px] mt-[33px] w-full lg:mt-[66px]">
             @foreach($questions as $cardIndex => $question)
-                <x-question-card :question="$question" :card-index="$cardIndex"/>
+                <x-faq-card :question="$question" :card-index="$cardIndex"/>
             @endforeach
         </div>
     </x-container>

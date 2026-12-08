@@ -15,16 +15,15 @@
     <x-section-line class="mb-[35px] mt-[35px] md:mb-[70px] lg:mt-[73px] lg:mb-[141px]"/>
     <x-container>
         <div class="flex flex-col items-center gap-[35px] text-center mb-[94px]">
-            <h4 class="text-[#242f51] text-[24px] max-w-[450px] font-semibold
-            md:text-[27px] lg:text-[30px] xlm:text-4xl">
+            <x-h4 class="max-w-[450px]">
                 Why you should choose
                 our app
-            </h4>
-            <div class="text-[#616368] md:text-base text-sm max-w-[640px]">The rise of mobile devices transforms the way
+            </x-h4>
+            <x-sub-heading class="max-w-[640px]">The rise of mobile devices transforms the way
                 we consume
                 information entirely
                 and the world's most elevant channels such as Facebook.
-            </div>
+            </x-sub-heading>
         </div>
         <div class="grid gap-x-[47px] grid-cols-1 gap-y-[70px] xlm:gap-x-[95px] justify-center
         md:grid-cols-[repeat(2,max-content)] lg:grid-cols-[repeat(3,max-content)]">

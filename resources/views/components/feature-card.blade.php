@@ -22,10 +22,10 @@
         </div>
     </div>
     <div>
-        <h5 class="font-semibold {{ $colors['title'] }} text-[20px]">{{ $feature['title'] }}</h5>
-        <div class="text-[#616368] max-w-[270px] mt-[12px]">
+        <x-h5 class="{{ $colors['title'] }} text-[20px]">{{ $feature['title'] }}</x-h5>
+        <x-sub-heading class="max-w-[270px] mt-[12px]">
             {{ $feature['text'] }}
-        </div>
+        </x-sub-heading>
     </div>
 </div>
 

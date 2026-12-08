@@ -70,9 +70,9 @@
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
         <div id="testimonial" class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
-            <x-h4 class="max-w-[483px]">Meet Client Satisfaction
+            <x-h3 class="max-w-[483px]">Meet Client Satisfaction
                 by using product
-            </x-h4>
+            </x-h3>
             <x-sub-heading class="max-w-[474px] mt-[14px] xlm:mt-[28px]">The rise of mobile devices transforms the way
                 we consume.
                 elevant channels such as Facebook.
@@ -94,13 +94,13 @@
                                             class="w-[22px] h-[21px] text-gray-700"/>
                                 @endfor
                             </div>
-                            <div class="text-xl text-[#242f51] font-semibold mt-[15px] xlm:mt-[29px] ">
+                            <x-h5 class="mt-[15px] xlm:mt-[29px]">
                                 {{ $comment['title'] }}
-                            </div>
-                            <div lang="en"
-                                 class="max-w-[569px] hyphens-auto text-base text-[#616368] mb-[30px] mt-[16px] xlm:mt-[32px] xlm:mb-[50px]">
+                            </x-h5>
+                            <x-sub-heading lang="en"
+                                 class="max-w-[569px] hyphens-auto mb-[30px] mt-[16px] xlm:mt-[32px] xlm:mb-[50px]">
                                 {{ $comment['text'] }}
-                            </div>
+                            </x-sub-heading>
                             <div class="flex gap-[30px] items-center  md:self-start mt-auto">
                                 <div class="max-w-[91px] max-h-[91px]">
                                     <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">

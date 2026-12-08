@@ -8,7 +8,7 @@
             <x-link variant="social" aria-label="Share on Slack" class="w-[44px] h-[44px]"><x-icon name="slack" icon-size="w-[31px] h-[31px]"/></x-link>
             <x-link variant="social" aria-label="Share on GitHub" class="w-[44px] h-[44px]"><x-icon name="github" icon-size="w-[31px] h-[31px]"/></x-link>
         </div>
-        <div class="text-center text-sm text-[rgba(255,255,255,0.212)] mt-[23px]  mb-[32px] xs:mt-[46px] xs:mb-[64px] md:mt-[91px] md:mb-[127px] ">
+        <div class="text-center text-xs text-[rgba(255,255,255,0.212)] mt-[23px] mb-[32px] xs:mt-[46px] xs:mb-[64px] md:text-sm md:mt-[91px] md:mb-[127px]">
             Copyright© Arifur Rahman Tushar 2019. All rights reserved
         </div>
     </x-container>

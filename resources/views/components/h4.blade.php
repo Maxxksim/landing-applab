@@ -1,3 +1,3 @@
 <x-heading>
-    <h4 {{ $attributes->merge(['class' => 'text-[26px] md:text-[30px] lg:text-[34px] xlm:text-[40px]']) }}>{{ $slot }}</h4>
+    <h4 {{ $attributes->merge(['class' => 'text-[24px] md:text-[27px] lg:text-[30px] xlm:text-[36px] leading-[127.78%]']) }}>{{ $slot }}</h4>
 </x-heading>
