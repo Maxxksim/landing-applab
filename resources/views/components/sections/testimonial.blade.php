@@ -122,12 +122,12 @@
             </div>
             <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute self-center">
                 <div class="flex gap-[10px] max-h-[50px] items-center">
-                    <x-arrow-button aria-label="Previous testimonial" disabled="slideIndex === 0"
-                                    ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
+                    <x-arrow-button aria-label="Previous testimonial" ::disabled="slideIndex === 0"
+                                    ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}'"
                                     class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
                     <div class="h-[25px] w-[1px] bg-divider"></div>
-                    <x-arrow-button aria-label="Next testimonial" disabled="slideIndex === 0"
-                                    ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
+                    <x-arrow-button aria-label="Next testimonial" ::disabled="slideIndex + 1 === totalComments"
+                                    ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}'"
                                     @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>
                 </div>
             </div>
