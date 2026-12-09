@@ -30,7 +30,7 @@
 @endphp
 
 
-<section id="key-features">
+<section>
     <x-container max-w="max-w-[1330px]" class="flex flex-col items-center lg:flex-row lg:items-stretch lg:gap-[37px]">
         <div class="max-w-fit w-full mt-[20px] lg:ml-[25px] lg:mx-0 lg:mt-[168px] lg:self-start xlm:ml-0">
             <div class="relative w-full max-w-[608px] aspect-[672/839]">
@@ -50,7 +50,7 @@
         </div>
         <div class="flex flex-col items-center text-center
              lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch xlm:mr-[40px]">
-            <x-heading size="title-md" class="max-w-[300px]">
+            <x-heading id="key-features" size="title-md" class="max-w-[300px]">
                 Awesome apps features
             </x-heading>
             <x-sub-heading class="max-w-[450px] mt-[25px] lg:w-[450px]">

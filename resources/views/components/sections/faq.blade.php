@@ -27,9 +27,9 @@
     ];
 @endphp
 
-<section id="faq">
+<section>
     <x-container class="flex flex-col items-center text-center">
-        <x-heading  size="title-lg" class="mt-[47px] md:mt-[95px] lg:mt-[190px]">
+        <x-heading id="faq" size="title-lg" class="mt-[47px] md:mt-[95px] lg:mt-[190px]">
             Frequently asked questions
         </x-heading>
         <x-sub-heading class="max-w-[635px] mt-[33px]">The rise of mobile devices transforms the way we consume

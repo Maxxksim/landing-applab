@@ -47,9 +47,9 @@
     ];
 @endphp
 
-<section id="pricing">
+<section>
     <x-container class="flex flex-col items-center text-center" x-data="{ paymentPeriod: 'monthly' }">
-        <x-heading  size="title-md" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
+        <x-heading id="pricing" size="title-md" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
             extra charges
         </x-heading>
         <x-sub-heading class="max-w-[634px] mt-[33px]">

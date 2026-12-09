@@ -45,7 +45,7 @@
     $clientPicture = 'aspect-square object-contain absolute';
 @endphp
 
-<section id="testimonial">
+<section>
     <x-container max-w="max-w-[1600px]" x-data="{ slideIndex: 0, totalComments: {{ count($comments) }} }"
                  class="flex flex-col items-center lg:items-start lg:flex-row">
         <div class="flex mt-[30px] w-full max-w-[823px] aspect-[823/520] relative lg:mt-[200px] lg:-mr-[20px] xlm:mt-[231px] ">
@@ -76,7 +76,7 @@
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
         <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
-            <x-heading size="title-lg" class="max-w-[483px]">Meet Client Satisfaction
+            <x-heading id="testimonial" size="title-lg" class="max-w-[483px]">Meet Client Satisfaction
                 by using product
             </x-heading>
             <x-sub-heading class="max-w-[474px] mt-[14px] xlm:mt-[28px]">The rise of mobile devices transforms the way
