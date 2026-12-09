@@ -10,7 +10,7 @@
     ];
 @endphp
 
-<nav {{ $attributes->merge(['class' => 'items-center text-[#242f51] gap-[16px] lg:gap-[36px] md:gap-[13px]']) }}>
+<nav {{ $attributes->merge(['class' => 'items-center text-primary gap-[16px] lg:gap-[36px] md:gap-[13px]']) }}>
     @foreach($links as $label => $href)
         <x-link href="{{ $href }}"
                 @click.prevent="$scrollTo('{{ $href }}'); $dispatch('menu-closing')">

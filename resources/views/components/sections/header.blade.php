@@ -3,7 +3,7 @@
             x-show="isOpened"
             x-transition.opacity.duration.300ms
             @click="isOpened = false"
-            class="fixed inset-0 -z-10 bg-[#242f51]/40  backdrop-blur-sm md:hidden"></div>
+            class="fixed inset-0 -z-10 bg-primary/40 backdrop-blur-sm md:hidden"></div>
     <x-container class="flex items-center lg:h-[244px] h-[122px] justify-between">
         <x-logo/>
         <div>
@@ -22,7 +22,7 @@
         <x-nav  x-cloak
                 class="md:ml-auto md:border-0 md:flex"
                 ::class="isOpened
-            ? 'flex flex-col absolute z-50 top-[150px] inset-x-4 rounded-md border border-[#242f51] bg-[#fcae61] p-6 md:static md:flex-row md:w-auto md:bg-transparent md:p-0'
+            ? 'flex flex-col absolute z-50 top-[150px] inset-x-4 rounded-md border-2 border-primary bg-brand p-6 md:static md:flex-row md:w-auto md:bg-transparent md:p-0'
             : 'hidden'"/>
         <x-button class="hidden ml-[26px] lg:ml-[53px] md:ml-[26px] md:block">
             Try for free

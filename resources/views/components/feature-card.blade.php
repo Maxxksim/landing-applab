@@ -6,9 +6,9 @@
 
 @php
     $colors = array_merge([
-        'iconBg' => 'bg-[#000000]',
-        'icon'   => 'text-[#000000]',
-        'title'  => 'text-[#242f51]',
+        'iconBg' => 'bg-black',
+        'icon'   => 'text-black',
+        'title'  => 'text-primary',
     ], $feature['colors'] ?? []);
 @endphp
 
@@ -22,7 +22,7 @@
         </div>
     </div>
     <div>
-        <x-h5 class="{{ $colors['title'] }} text-[20px]">{{ $feature['title'] }}</x-h5>
+        <x-heading level="3" size="card" class="{{ $colors['title'] }} text-[20px]">{{ $feature['title'] }}</x-heading>
         <x-sub-heading class="max-w-[270px] mt-[12px]">
             {{ $feature['text'] }}
         </x-sub-heading>

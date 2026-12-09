@@ -6,19 +6,19 @@
             'icon' => 'bill',
             'title' => 'Automatic Payouts',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#ffecef]', 'icon' => 'text-[#f55767]', 'title' => 'text-[#f55767]'],
+            'colors' => ['iconBg' => 'bg-tone-rose-soft', 'icon' => 'text-tone-rose', 'title' => 'text-tone-rose'],
         ],
         [
             'icon' => 'network',
             'title' => 'Network Effect',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#f4f4ff]', 'icon' => 'text-[#2563ff]', 'title' => 'text-[#2563ff]'],
+            'colors' => ['iconBg' => 'bg-tone-blue-soft', 'icon' => 'text-tone-blue', 'title' => 'text-tone-blue'],
         ],
         [
             'icon' => 'badge',
             'title' => 'Bigger Rewards Method',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#e4ffee]', 'icon' => 'text-[#40975f]', 'title' => 'text-[#40975f]'],
+            'colors' => ['iconBg' => 'bg-tone-green-soft', 'icon' => 'text-tone-green', 'title' => 'text-tone-green'],
         ],
     ];
 @endphp
@@ -29,12 +29,12 @@
         <div class="w-full flex flex-col items-stretch lg:items-start lg:ml-[25px] lg:mr-[15px] xlm:ml-[55px] xlm:mr-[160px]">
             <div class="flex gap-[30px] mt-[15px] text-center flex-col items-center justify-center
             xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px]">
-                <x-h3 class="font-semibold md:text-[40px] text-[28px] text-[#242f51] max-w-[430px] xlm:mr-[77px] lg:mr-[38px]">
+                <x-heading level="2" size="title-lg" class="max-w-[430px] xlm:mr-[77px] lg:mr-[38px]">
                     Smart jackpots that
                     you may love this
                     anytime & anywhere
-                </x-h3>
-                <div class="w-[148px] h-[1px] bg-[#4b4a48] lg:w-[1px] lg:h-[148px]"></div>
+                </x-heading>
+                <div class="w-[148px] h-[1px] bg-divider-strong lg:w-[1px] lg:h-[148px]"></div>
                 <x-sub-heading class="max-w-[406px] xlm:ml-[47px] lg:ml-[23px]">
                     The rise of mobile devices transforms the way we
                     consume information entirely and the world's most

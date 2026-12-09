@@ -1,6 +1,6 @@
 @php
     $activeBtn = 'text-white font-bold';
-    $notActiveBtn = 'text-[#616368]/[0.749] font-medium cursor-pointer hover:underline';
+    $notActiveBtn = 'text-body/[0.749] font-medium cursor-pointer hover:underline';
 
     $features = [
          'Drag & Drop Builder',
@@ -17,7 +17,7 @@
                 'monthly' => 0,
                 'annually' => 594,
             ],
-            'items' => $features,
+            'features' => $features,
             'button' => [
                 'monthly' => 'Start free trail',
                 'annually' => 'Subscribe now',
@@ -34,7 +34,7 @@
                 'monthly' => 99,
                 'annually' => 891,
                 ],
-            'items' => $features,
+            'features' => $features,
             'button' => [
                 'monthly' => 'Subscribe now',
                 'annually' => 'Subscribe now',
@@ -47,20 +47,20 @@
     ];
 @endphp
 
-<section>
+<section id="pricing">
     <x-container class="flex flex-col items-center text-center" x-data="{ paymentPeriod: 'monthly' }">
-        <x-h4 id="pricing" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
+        <x-heading level="2" size="title-md" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
             extra charges
-        </x-h4>
+        </x-heading>
         <x-sub-heading class="max-w-[634px] mt-[33px]">
             The rise of mobile devices transforms the way we consume information entirely
             and the world's most elevant channels such as Facebook.
         </x-sub-heading>
 
-        <div class="max-w-[283px] w-full flex border-2 border-[#ebebeb]
+        <div class="max-w-[283px] w-full flex border-2 border-plan-border
           rounded-[29px] mt-[41px] mb-[19px] lg:mt-[82px] lg:mb-[39px] relative p-[3px]">
 
-            <div class="absolute w-[136px] h-[48px] rounded-[29px] bg-[#2500f9]
+            <div class="absolute w-[136px] h-[48px] rounded-[29px] bg-accent
                  transition-transform duration-300 ease-in-out"
                  :class="paymentPeriod === 'annually' ? 'translate-x-full' : 'translate-x-0'"></div>
 

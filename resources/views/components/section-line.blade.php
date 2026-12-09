@@ -1,1 +1,1 @@
-<div {{ $attributes->merge(['class' => 'bg-[#e5e6e5] h-[2px] w-full']) }}></div>
+<div {{ $attributes->merge(['class' => 'bg-section-line h-[2px] w-full']) }}></div>

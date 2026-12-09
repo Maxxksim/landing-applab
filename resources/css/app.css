@@ -11,13 +11,44 @@
 @theme {
     --font-sans: 'Poppins', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
     'Segoe UI Symbol', 'Noto Color Emoji';
-    --font-pacifico: "Pacifico";
     --font-aquino: "Aquino";
     --font-exmouth: "Exmouth";
     --font-big-noodle-titling: "Big Noodle Titling";
     --font-couture-bold: "Couture";
     --breakpoint-xs: 23.438rem;
     --breakpoint-xlm: 90rem;
+
+    --color-primary: #242f51;
+    --color-body: #616368;
+    --color-accent: #2500f9;
+    --color-brand: #fcae61;
+    --color-star: #ffcc00;
+    --color-footer: #09142e;
+    --color-gold: #feaa25;
+
+    --color-surface: #f5f7fa;
+    --color-surface-muted: #eff3f8;
+    --color-badge: #e2eaed;
+    --color-section-line: #e5e6e5;
+    --color-plan-border: #ebebeb;
+    --color-divider: #e7e7e7;
+    --color-divider-strong: #4b4a48;
+    --color-disabled: #dee1e6;
+
+    --color-tone-rose: #f55767;
+    --color-tone-rose-soft: #ffecef;
+    --color-tone-blue: #2563ff;
+    --color-tone-blue-soft: #f4f4ff;
+    --color-tone-green: #40975f;
+    --color-tone-green-soft: #e4ffee;
+    --color-tone-sandy: #fff6d3;
+    --color-tone-sky: #eaf9ff;
+    --color-tone-peach: #fdeee4;
+
+    --shadow-plan: 4px 55px 62px 0 rgb(144 163 177 / 0.18);
+    --drop-shadow-plan-top: -4px -55px 31px rgb(144 163 177 / 0.18);
+    --shadow-glow: 0 0 15px rgb(0 0 0 / 0.15);
+    --drop-shadow-phone: 0 20px 30px rgb(36 47 81 / 0.25);
 
 }
 

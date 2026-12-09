@@ -1,9 +1,9 @@
 @php
     $text = 'Get your blood tests delivered at home collect a sample from the news your blood tests.';
     $colors = [
-        'performance' => ['iconBg' => 'bg-[#ffecef]', 'icon' => 'text-[#f55767]', 'title' => 'text-[#f55767]'],
-        'prototyping' => ['iconBg' => 'bg-[#f4f4ff]', 'icon' => 'text-[#2563ff]', 'title' => 'text-[#2563ff]'],
-        'vector' => ['iconBg' => 'bg-[#e4ffee]', 'icon' => 'text-[#40975f]', 'title' => 'text-[#40975f]'],
+        'performance' => ['iconBg' => 'bg-tone-rose-soft', 'icon' => 'text-tone-rose', 'title' => 'text-tone-rose'],
+        'prototyping' => ['iconBg' => 'bg-tone-blue-soft', 'icon' => 'text-tone-blue', 'title' => 'text-tone-blue'],
+        'vector' => ['iconBg' => 'bg-tone-green-soft', 'icon' => 'text-tone-green', 'title' => 'text-tone-green'],
     ];
 
     $features = [
@@ -51,9 +51,9 @@
         <div id="key-features"
              class="flex flex-col items-center text-center
              lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch lg:mt-[115px] xlm:mr-[40px]">
-            <x-h4 class="max-w-[300px]">
+            <x-heading level="2" size="title-md" class="max-w-[300px]">
                 Awesome apps features
-            </x-h4>
+            </x-heading>
             <x-sub-heading class="max-w-[450px] mt-[25px] lg:w-[450px]">
                 Increase productivity with a simple to-do app. app for
                 managing your personal budgets.

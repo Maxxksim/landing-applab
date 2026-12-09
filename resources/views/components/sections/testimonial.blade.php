@@ -39,13 +39,13 @@
         ],
     ];
 
-    $activeBtn = 'bg-[#eff3f8] text-[#2500f9] cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-[0_0_15px_rgba(0,0,0,0.15)] focus-visible:shadow-[0_0_15px_rgba(0,0,0,0.15)]';
-    $notActiveBtn = 'pointer-events-none text-[#dee1e6]';
+    $activeBtn = 'bg-surface-muted text-accent cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-glow focus-visible:shadow-glow]';
+    $notActiveBtn = 'pointer-events-none text-disabled';
     $maxMark = 5;
     $clientPicture = 'aspect-square object-contain absolute';
 @endphp
 
-<section>
+<section id="testimonial">
     <x-container max-w="max-w-[1600px]" x-data="{ slideIndex: 0, totalComments: {{ count($comments) }} }"
                  class="flex flex-col items-center lg:items-start lg:flex-row">
         <div class="flex mt-[30px] w-full max-w-[823px] aspect-[823/520] relative lg:mt-[200px] lg:-mr-[20px] xlm:mt-[231px] ">
@@ -69,10 +69,10 @@
             <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
-        <div id="testimonial" class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
-            <x-h3 class="max-w-[483px]">Meet Client Satisfaction
+        <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
+            <x-heading level="2" size="title-lg" class="max-w-[483px]">Meet Client Satisfaction
                 by using product
-            </x-h3>
+            </x-heading>
             <x-sub-heading class="max-w-[474px] mt-[14px] xlm:mt-[28px]">The rise of mobile devices transforms the way
                 we consume.
                 elevant channels such as Facebook.
@@ -87,17 +87,17 @@
                             <div class="flex gap-[9px]">
                                 @for($i = 0; $i < $comment['mark']; $i++)
                                     <x-icon name="star" view-box="0 0 22 21"
-                                            class="w-[22px] h-[21px] text-[#ffcc00]"/>
+                                            class="w-[22px] h-[21px] text-star"/>
                                 @endfor
                                 @for($i = 0; $i < $maxMark - $comment['mark']; $i++)
                                     <x-icon name="star" view-box="0 0 22 21"
                                             class="w-[22px] h-[21px] text-gray-700"/>
                                 @endfor
                             </div>
-                            <x-h5 class="mt-[15px] xlm:mt-[29px]">
+                            <x-heading level="3" size="card" class="mt-[15px] xlm:mt-[29px]">
                                 {{ $comment['title'] }}
-                            </x-h5>
-                            <x-sub-heading lang="en"
+                            </x-heading>
+                            <x-sub-heading
                                  class="max-w-[569px] hyphens-auto mb-[30px] mt-[16px] xlm:mt-[32px] xlm:mb-[50px]">
                                 {{ $comment['text'] }}
                             </x-sub-heading>
@@ -106,8 +106,8 @@
                                     <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Client picture">
                                 </div>
                                 <div class="flex flex-col text-lg gap-[7px] xlm:gap-[15px]">
-                                    <div class="font-semibold text-[#242f51]">{{ $comment['author']['name'] }}</div>
-                                    <div class="text-[#616368]">{{ $comment['author']['description'] }}</div>
+                                    <div class="font-semibold text-primary">{{ $comment['author']['name'] }}</div>
+                                    <div class="text-body">{{ $comment['author']['description'] }}</div>
                                 </div>
                             </div>
                         </div>
@@ -119,7 +119,7 @@
                     <x-arrow-button aria-label="Previous testimonial"
                                     ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                                     class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
-                    <div class="h-[25px] w-[1px] bg-[#e7e7e7]"></div>
+                    <div class="h-[25px] w-[1px] bg-divider"></div>
                     <x-arrow-button aria-label="Next testimonial"
                             ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                             @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>

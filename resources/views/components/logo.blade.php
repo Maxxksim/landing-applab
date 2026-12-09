@@ -2,8 +2,8 @@
 
 @php
     $variants = [
-        'header' => ['app' => 'text-[#fcae61]', 'lab' => 'text-[#242f51]'],
-        'footer' => ['app' => 'text-[#fcae61]', 'lab' => 'text-white'],
+        'header' => ['app' => 'text-brand', 'lab' => 'text-primary'],
+        'footer' => ['app' => 'text-brand', 'lab' => 'text-white'],
     ];
     $colors = $variants[$variant] ?? $variants['header'];
 @endphp

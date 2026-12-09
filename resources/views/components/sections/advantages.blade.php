@@ -2,12 +2,12 @@
     $text = 'Get your blood tests delivered at home collect a sample from the news your blood tests.';
 
     $features = [
-        ['icon' => 'app',              'title' => 'App Development', 'text' => $text, 'colors' => ['iconBg' => 'bg-[#ffecef]']],
-        ['icon' => 'trophy',           'title' => '10 Times Award',  'text' => $text, 'colors' => ['iconBg' => 'bg-[#eaf9ff]']],
-        ['icon' => 'cloud-storage',    'title' => 'Cloud Storage',   'text' => $text, 'colors' => ['iconBg' => 'bg-[#fff6d3]']],
-        ['icon' => 'customization',    'title' => 'Customization',   'text' => $text, 'colors' => ['iconBg' => 'bg-[#e4ffee]']],
-        ['icon' => 'ux-planning',      'title' => 'UX Planning',     'text' => $text, 'colors' => ['iconBg' => 'bg-[#f4f4ff]']],
-        ['icon' => 'customer-support', 'title' => 'Customer Support','text' => $text, 'colors' => ['iconBg' => 'bg-[#fdeee4]']],
+        ['icon' => 'app',              'title' => 'App Development', 'text' => $text, 'colors' => ['iconBg' => 'bg-tone-rose-soft']],
+        ['icon' => 'trophy',           'title' => '10 Times Award',  'text' => $text, 'colors' => ['iconBg' => 'bg-tone-sky']],
+        ['icon' => 'cloud-storage',    'title' => 'Cloud Storage',   'text' => $text, 'colors' => ['iconBg' => 'bg-tone-sandy']],
+        ['icon' => 'customization',    'title' => 'Customization',   'text' => $text, 'colors' => ['iconBg' => 'bg-tone-green-soft']],
+        ['icon' => 'ux-planning',      'title' => 'UX Planning',     'text' => $text, 'colors' => ['iconBg' => 'bg-tone-blue-soft']],
+        ['icon' => 'customer-support', 'title' => 'Customer Support','text' => $text, 'colors' => ['iconBg' => 'bg-tone-peach']],
     ];
 @endphp
 
@@ -15,10 +15,10 @@
     <x-section-line class="mb-[35px] mt-[35px] md:mb-[70px] lg:mt-[73px] lg:mb-[141px]"/>
     <x-container>
         <div class="flex flex-col items-center gap-[35px] text-center mb-[94px]">
-            <x-h4 class="max-w-[450px]">
+            <x-heading level="2" size="title-md" class="max-w-[450px]">
                 Why you should choose
                 our app
-            </x-h4>
+            </x-heading>
             <x-sub-heading class="max-w-[640px]">The rise of mobile devices transforms the way
                 we consume
                 information entirely

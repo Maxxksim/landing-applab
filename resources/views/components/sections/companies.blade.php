@@ -1,6 +1,6 @@
 <section>
-    <x-container class="grid lg:grid-cols-5 md:grid-cols-2 grid-cols-1 place-items-center leading-none text-[#242F51] xlm:gap-[32px] md:gap-[16px] gap-[32px]">
-        <h6 class="text-base col-span-full md:mt-[72px] lg:mt-[144px] mt-[44px]">Trusted by companies like</h6>
+    <x-container class="grid lg:grid-cols-5 md:grid-cols-2 grid-cols-1 place-items-center leading-none text-primary xlm:gap-[32px] md:gap-[16px] gap-[32px]">
+        <p class="text-base col-span-full md:mt-[72px] lg:mt-[144px] mt-[44px] block">Trusted by companies like</p>
         <div class="w-[133px] h-[42px] xlm:ml-[100px] lg:ml-[50px]">
             <x-companies.c1/>
         </div>

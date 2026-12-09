@@ -6,25 +6,25 @@
             'icon' => 'app',
             'title' => 'App Development',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#ffecef]'],
+            'colors' => ['iconBg' => 'bg-tone-rose-soft'],
         ],
         [
             'icon' => 'ux-planning',
             'title' => 'UX Planning',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#e4ffee]'],
+            'colors' => ['iconBg' => 'bg-tone-green-soft'],
         ],
         [
             'icon' => 'cloud-storage',
             'title' => 'Cloud Storage',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#fff6d3]'],
+            'colors' => ['iconBg' => 'bg-tone-sandy'],
         ],
         [
             'icon' => 'customer-support',
             'title' => 'Customer Support',
             'text' => $text,
-            'colors' => ['iconBg' => 'bg-[#f4f4ff]'],
+            'colors' => ['iconBg' => 'bg-tone-blue-soft'],
         ],
     ];
 @endphp
@@ -34,8 +34,9 @@
 
         <div class="flex flex-col text-center items-center lg:items-stretch lg:text-left lg:ml-[40px]">
 
-            <x-h4 class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
-                that we built</x-h4>
+            <x-heading level="2" size="title-md" class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
+                that we built
+            </x-heading>
             <x-sub-heading class="max-w-[392px] mt-[30px]">
                 The rise of mobile devices transforms the way we
                 consume information entirely.
