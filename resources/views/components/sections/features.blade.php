@@ -51,7 +51,7 @@
         <div id="key-features"
              class="flex flex-col items-center text-center
              lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch lg:mt-[115px] xlm:mr-[40px]">
-            <x-heading level="2" size="title-md" class="max-w-[300px]">
+            <x-heading  size="title-md" class="max-w-[300px]">
                 Awesome apps features
             </x-heading>
             <x-sub-heading class="max-w-[450px] mt-[25px] lg:w-[450px]">

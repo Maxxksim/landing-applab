@@ -5,7 +5,7 @@
                  alt="Integrations">
         </div>
         <div class="flex flex-col items-center text-center mt-[30px] xlm:mt-[257px] xlm:mr-[100px] xlm:mr-[100px] lg:items-stretch lg:mt-[128px] lg:mr-[50px] lg:text-left">
-            <x-heading level="2" size="title-md" class="max-w-[349px]">Designed & built by
+            <x-heading  size="title-md" class="max-w-[349px]">Designed & built by
                 the latest code
                 integration
             </x-heading>

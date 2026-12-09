@@ -34,7 +34,7 @@
 
         <div class="flex flex-col text-center items-center lg:items-stretch lg:text-left lg:ml-[40px]">
 
-            <x-heading level="2" size="title-md" class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
+            <x-heading  size="title-md" class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
                 that we built
             </x-heading>
             <x-sub-heading class="max-w-[392px] mt-[30px]">

@@ -9,7 +9,7 @@
     <x-container class="max-w-[1600px] relative flex flex-col lg:flex-row">
         <div class="relative z-10 mt-[40px] lg:ml-[50px] lg:pb-[300px] text-center flex flex-col items-center
          lg:items-stretch lg:text-left xlm:ml-[200px] xlm:mt-[96px] xlm:pb-[165px]">
-            <x-heading level="2" size="title-xl">
+            <x-heading  size="title-xl">
                Download our App now !
             </x-heading>
             <x-sub-heading class="mt-[30px] max-w-[634px]">
