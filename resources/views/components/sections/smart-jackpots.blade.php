@@ -26,7 +26,7 @@
 
 <section>
     <x-container>
-        <div class="w-full flex flex-col items-stretch lg:items-start lg:ml-[25px] lg:mr-[15px] xlm:ml-[55px] xlm:mr-[160px]">
+        <div class="flex flex-col items-stretch lg:items-start lg:ml-[25px] lg:mr-[15px] xlm:ml-[55px] xlm:mr-[160px]">
             <div class="flex gap-[30px] mt-[15px] text-center flex-col items-center justify-center
             xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px]">
                 <x-heading  size="title-lg" class="max-w-[430px] xlm:mr-[77px] lg:mr-[38px]">

@@ -9,7 +9,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="overflow-x-clip">
+<body>
 
 <x-sections.header/>
 <main>
