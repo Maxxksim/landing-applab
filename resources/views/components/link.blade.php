@@ -1,4 +1,4 @@
-@props(['variant' => 'primary', 'href' => null])
+@props(['variant' => 'primary', 'href' => '#'])
 
 @php
     $variants = [
@@ -6,8 +6,12 @@
         'secondary' => 'text-accent hover:underline focus-visible:underline',
         'social'    => 'hover:text-white focus-visible:text-white'
         ];
+
+    $isAnchor = str_starts_with($href, '#');
 @endphp
 
-<a {{ $attributes->merge(['class' => "block lg:text-base flex justify-center items-center min-w-[44px] min-h-[44px] cursor-pointer $variants[$variant]"]) }}>
+<a href="{{ $href }}"
+   @if($isAnchor) @click.prevent="$scrollTo('{{ $href }}')" @endif
+        {{ $attributes->merge(['class' => "flex justify-center items-center min-w-[44px] min-h-[44px] cursor-pointer lg:text-base {$variants[$variant]}"]) }}>
     {{ $slot }}
 </a>

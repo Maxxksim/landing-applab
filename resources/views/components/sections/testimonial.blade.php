@@ -39,7 +39,7 @@
         ],
     ];
 
-    $activeBtn = 'bg-surface-muted text-accent cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-glow focus-visible:shadow-glow]';
+    $activeBtn = 'bg-surface-muted text-accent cursor-pointer hover:scale-110 focus-visible:scale-110 hover:shadow-glow focus-visible:shadow-glow';
     $notActiveBtn = 'pointer-events-none text-disabled';
     $maxMark = 5;
     $clientPicture = 'aspect-square object-contain absolute';
@@ -90,7 +90,7 @@
                      :style="{ '--slideIndex': slideIndex }">
                     @foreach($comments as $comment)
                         <div class="grow-0 shrink-0 basis-full flex flex-col items-center lg:items-stretch">
-                            <div class="flex gap-[9px]" aria-label="Rated {{ $comment['mark'] }} out of {{ $maxMark }}">
+                            <div class="flex gap-[9px]" role="img" aria-label="Rated {{ $comment['mark'] }} out of {{ $maxMark }}">
                                 @for($i = 0; $i < $comment['mark']; $i++)
                                     <x-icon name="star" view-box="0 0 22 21"
                                             class="w-[22px] h-[21px] text-star"/>
@@ -122,11 +122,11 @@
             </div>
             <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute self-center">
                 <div class="flex gap-[10px] max-h-[50px] items-center">
-                    <x-arrow-button aria-label="Previous testimonial"
+                    <x-arrow-button aria-label="Previous testimonial" disabled="slideIndex === 0"
                                     ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                                     class="rotate-180" @click="slideIndex = Math.max(slideIndex - 1, 0)"/>
                     <div class="h-[25px] w-[1px] bg-divider"></div>
-                    <x-arrow-button aria-label="Next testimonial"
+                    <x-arrow-button aria-label="Next testimonial" disabled="slideIndex === 0"
                                     ::class="slideIndex + 1 === totalComments ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}' "
                                     @click="slideIndex = Math.min(slideIndex + 1, totalComments - 1)"/>
                 </div>

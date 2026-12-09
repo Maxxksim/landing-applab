@@ -9,6 +9,7 @@
         'title-md' => 'text-[24px] leading-[127.78%] md:text-[27px] lg:text-[36px]',
         'card'     => 'text-lg lg:text-xl',
     ];
+    $weight = (int) $level === 3 ? 'font-bold' : 'font-semibold';
 @endphp
 
-<{{ $tag }} {{ $attributes->class(['text-primary font-semibold', $sizes[$size] ?? null]) }}>{{ $slot }}</{{ $tag }}>
+<{{ $tag }} {{ $attributes->class(['text-primary', $weight, $sizes[$size] ?? null]) }}>{{ $slot }}</{{ $tag }}>

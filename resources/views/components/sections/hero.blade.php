@@ -1,4 +1,4 @@
-<section class="relative overflow-clip" id="home">
+<section x-data class="relative overflow-clip" id="home">
     <div class="absolute inset-x-0 bottom-0 h-[245px]
                 bg-[url('../images/hero/background/city.png')]
                 bg-[length:1600px_auto] bg-[position:center_bottom] bg-repeat-x"></div>

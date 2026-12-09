@@ -1,6 +1,6 @@
 @php
     $activeBtn = 'text-white font-bold';
-    $notActiveBtn = 'text-body/[0.749] font-medium cursor-pointer hover:underline';
+    $notActiveBtn = 'text-body font-medium cursor-pointer hover:underline';
 
     $features = [
          'Drag & Drop Builder',

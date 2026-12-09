@@ -2,18 +2,18 @@
 
 @php
     $links = [
-        'Home'        => 'home',
-        'Key Features' => 'key-features',
-        'Pricing'     => 'pricing',
-        'Testimonial' => 'testimonial',
-        'FAQ'         => 'faq',
+        'Home'        => '#home',
+        'Key Features' => '#key-features',
+        'Pricing'     => '#pricing',
+        'Testimonial' => '#testimonial',
+        'FAQ'         => '#faq',
     ];
 @endphp
 
 <nav {{ $attributes->merge(['class' => 'items-center text-primary gap-[16px] lg:gap-[36px] md:gap-[13px]']) }}>
     @foreach($links as $label => $href)
         <x-link href="{{ $href }}"
-                @click.prevent="$scrollTo('{{ $href }}'); $dispatch('menu-closing')">
+                @click.prevent="$dispatch('menu-closing')">
             {{ $label }}
         </x-link>
     @endforeach
