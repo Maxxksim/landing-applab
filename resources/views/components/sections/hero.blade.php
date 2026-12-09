@@ -41,7 +41,7 @@
          lg:mr-[50px] md:mt-[103px]  md:mr-[30px]  md:self-start md:mb-[66px]  drop-shadow-phone">
             <img class="h-full w-full object-contain"
                  src="{{ Vite::asset('resources/images/hero/phone.svg') }}"
-                 alt="Manage Statistics">
+                 alt="App screen is showing statistics">
         </div>
     </x-container>
 </section>

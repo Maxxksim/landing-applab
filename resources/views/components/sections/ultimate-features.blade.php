@@ -66,11 +66,11 @@
 
             <img class="absolute left-0 top-[12.03%] w-[63.61%] h-auto"
                  src="{{ Vite::asset('resources/images/ultimate-features/phone1.png') }}"
-                 alt="Enhance Productivity">
+                 alt="Phone screen is focusing on enhance productivity with the app" loading="lazy">
 
             <img class="absolute bottom-0 right-[7.638%] w-[64.03%] h-auto"
                  src="{{ Vite::asset('resources/images/ultimate-features/phone2.png') }}"
-                 alt="Enhance Productivity">
+                 alt="Phone screen is showing planning ability in the app" loading="lazy">
         </div>
     </div>
 </section>

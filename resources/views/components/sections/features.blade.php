@@ -30,7 +30,7 @@
 @endphp
 
 
-<section>
+<section id="key-features">
     <x-container max-w="max-w-[1330px]" class="flex flex-col items-center lg:flex-row lg:items-stretch lg:gap-[37px]">
         <div class="max-w-fit w-full mt-[20px] lg:ml-[25px] lg:mx-0 lg:mt-[168px] lg:self-start xlm:ml-0">
             <div class="relative w-full max-w-[608px] aspect-[672/839]">
@@ -45,13 +45,12 @@
 
                 <img class="relative block mx-auto w-[94.736%] aspect-[576/839] object-contain"
                      src="{{ Vite::asset('resources/images/features/phone.png') }}"
-                     alt="Smart Search">
+                     alt="Phone is showing the app's smart searching" loading="lazy">
             </div>
         </div>
-        <div id="key-features"
-             class="flex flex-col items-center text-center
-             lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch lg:mt-[115px] xlm:mr-[40px]">
-            <x-heading  size="title-md" class="max-w-[300px]">
+        <div class="flex flex-col items-center text-center
+             lg:mt-[220px] lg:mr-[25px] lg:text-left lg:items-stretch xlm:mr-[40px]">
+            <x-heading size="title-md" class="max-w-[300px]">
                 Awesome apps features
             </x-heading>
             <x-sub-heading class="max-w-[450px] mt-[25px] lg:w-[450px]">
