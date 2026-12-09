@@ -35,7 +35,7 @@
             <span x-text="button[paymentPeriod]">{{ $plan['button']['monthly'] }}</span>
         </x-button>
 
-        <x-link x-show="trialLink[paymentPeriod]" x-cloak variant="secondary" class="mt-[8px]">
+        <x-link href="#" x-show="trialLink[paymentPeriod]" x-cloak variant="secondary" class="mt-[8px]">
             <span x-text="trialLink[paymentPeriod]">{{ $plan['trialLink']['monthly'] }}</span>
         </x-link>
     </div>

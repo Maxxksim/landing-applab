@@ -1,10 +1,10 @@
-@props(['variant' => 'primary'])
+@props(['variant' => 'primary', 'href' => null])
 
 @php
-    $variants= [
-        'primary' => 'hover:text-pink-500 focus-visible:text-text-pink-500 md:hover:text-brand focus-visible:text-brand',
+    $variants = [
+        'primary'   => 'hover:text-pink-500 focus-visible:text-pink-500 md:hover:text-brand focus-visible:text-brand',
         'secondary' => 'text-accent hover:underline focus-visible:underline',
-        'social' => 'hover:text-white focus-visible:text-white'
+        'social'    => 'hover:text-white focus-visible:text-white'
         ];
 @endphp
 
