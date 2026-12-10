@@ -10,7 +10,7 @@
         ],
         [
             'icon' => 'ux-planning',
-            'title' => 'UX Planning',
+            'title' => 'UX Planing',
             'text' => $text,
             'colors' => ['iconBg' => 'bg-tone-green-soft'],
         ],
@@ -32,31 +32,29 @@
 <section class="flex flex-col lg:flex-row">
     <x-container class="relative flex flex-col items-center lg:items-start lg:flex-row">
 
-        <div class="flex flex-col text-center items-center lg:items-stretch lg:text-left lg:ml-[40px]">
+        <div class="flex flex-col mt-[50px] text-center items-center lg:items-stretch lg:text-left lg:ml-[110px] xlm:ml-[210px] lg:mt-[210px]">
 
-            <x-heading  size="title-md" class="mt-[50px] max-w-[320px] lg:mt-[196px]">Ultimate features
+            <x-heading  size="title-md" class="max-w-[320px] ">Ultimate features
                 that we built
             </x-heading>
-            <x-sub-heading class="max-w-[392px] mt-[30px]">
+            <x-sub-heading class="max-w-[400px] mt-[20px]">
                 The rise of mobile devices transforms the way we
                 consume information entirely.
             </x-sub-heading>
 
-
-            <div class="grid grid-cols-[repeat(1,max-content)] justify-center content-center gap-y-[60px] gap-x-[25px] mt-[64px]
-             md:grid-cols-[repeat(2,max-content)] xlm:gap-x-[95px]">
+            <div class="grid w-full grid-cols-1 justify-center content-center gap-y-[60px] gap-x-[25px] mt-[60px]
+            md:w-auto md:ml-[10px] md:grid-cols-[repeat(2,max-content)] xlm:gap-x-[95px]">
 
                 @foreach ($features as $feature)
-                    <x-feature-card :feature="$feature"
-                                    class="flex-col text-center items-center lg:items-start lg:text-left"/>
+                    <x-feature-card :feature="$feature" class="flex-col text-center gap-[30px]
+                    items-center lg:items-start lg:text-left"/>
                 @endforeach
             </div>
 
-            <x-button class="mt-[55px]">See all</x-button>
+            <x-button class="mt-[55px] ml-[10px]">See all</x-button>
         </div>
     </x-container>
-    <div class="w-full ml-auto mt-[30px] lg:-ml-[50px] max-w-[720px] lg:mt-[380px] xlm:-ml-[1.282%] xlm:mt-[253px]">
-
+    <div class="w-full ml-auto mt-[30px] lg:-ml-[50px] max-w-[720px] lg:mt-[123px] xlm:mt-[253px]">
         <div class="relative w-full max-w-[720px] aspect-[720/806]">
 
             <div class="absolute top-0 right-0 w-[92.08%] aspect-[663/772]

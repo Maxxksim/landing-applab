@@ -59,7 +59,7 @@
             </x-sub-heading>
             <div class="flex flex-col items-center  gap-[52px] md:mt-[80px] mt-[46px] lg:items-stretch">
                 @foreach($features as $feature)
-                    <x-feature-card :feature="$feature" class="md:flex-row flex-col"/>
+                    <x-feature-card :feature="$feature" class="md:flex-row flex-col gap-[35px]"/>
                 @endforeach
             </div>
         </div>

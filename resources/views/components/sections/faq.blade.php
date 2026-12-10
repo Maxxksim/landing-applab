@@ -32,16 +32,16 @@
         <x-heading id="faq" size="title-lg" class="mt-[47px] md:mt-[95px] lg:mt-[190px]">
             Frequently asked questions
         </x-heading>
-        <x-sub-heading class="max-w-[635px] mt-[33px]">The rise of mobile devices transforms the way we consume
+        <x-sub-heading class="max-w-[635px] mt-[30px]">The rise of mobile devices transforms the way we consume
             information entirely
             and the world's most relevant channels such as Facebook.
         </x-sub-heading>
         <div x-data="{ activeCard: 0 }"
-             class="flex flex-col gap-[10px] max-w-[945px] mt-[33px] w-full lg:mt-[66px] lg:px-[58px] xlm:px-0">
+             class="flex flex-col gap-[10px] max-w-[945px] mt-[30px] w-full lg:mt-[60px] lg:px-[58px] xlm:px-0">
             @foreach($questions as $cardIndex => $question)
                 <x-faq-card :question="$question" :card-index="$cardIndex"/>
             @endforeach
         </div>
     </x-container>
-    <x-section-line class="mt-[56px] lg:mt-[112px]"/>
+    <x-section-line class="mt-[25px] md:mt-[50px] lg:mt-[112px]"/>
 </section>

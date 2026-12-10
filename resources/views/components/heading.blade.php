@@ -12,4 +12,4 @@
     $weight = (int) $level === 3 ? 'font-bold' : 'font-semibold';
 @endphp
 
-<{{ $tag }} {{ $attributes->class(['text-primary', $weight, $sizes[$size] ?? null]) }}>{{ $slot }}</{{ $tag }}>
+<{{ $tag }} {{ $attributes->class(['text-primary text-balance lg:text-wrap', $weight, $sizes[$size] ?? null]) }}>{{ $slot }}</{{ $tag }}>

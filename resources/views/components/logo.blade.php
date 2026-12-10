@@ -10,7 +10,7 @@
 
 <svg role="img" aria-label="AppLab"
      viewBox="0 0 117 32" xmlns="http://www.w3.org/2000/svg"
-        {{ $attributes->merge(['class' => 'w-[98px] h-[32px]']) }}>
+        {{ $attributes->merge(['class' => 'w-[117px] h-[32px]']) }}>
     <path class="{{ $colors['app'] }}"
           d="M14.97 19.28H7.11L5.85 23H0.48L8.1 1.94H14.04L21.66 23H16.23L14.97 19.28ZM13.65 15.32L11.04 7.61L8.46 15.32H13.65Z"/>
     <path class="{{ $colors['app'] }}"

@@ -15,7 +15,7 @@
     <x-section-line class="mb-[35px] mt-[35px] md:mb-[70px] lg:mt-[73px] lg:mb-[141px]"/>
     <x-container>
         <div class="flex flex-col items-center gap-[35px] text-center mb-[94px]">
-            <x-heading  size="title-md" class="max-w-[450px]">
+            <x-heading size="title-md" class="max-w-[450px]">
                 Why you should choose
                 our app
             </x-heading>
@@ -25,10 +25,10 @@
                 and the world's most elevant channels such as Facebook.
             </x-sub-heading>
         </div>
-        <div class="grid gap-x-[47px] grid-cols-1 gap-y-[70px] xlm:gap-x-[95px] justify-center
+        <div class="grid gap-x-[47px] grid-cols-1 gap-y-[70px] xlm:gap-x-[85px] justify-center
         md:grid-cols-[repeat(2,max-content)] lg:grid-cols-[repeat(3,max-content)]">
             @foreach ($features as $feature)
-                <x-feature-card :feature="$feature" class="flex-col text-center"/>
+                <x-feature-card :feature="$feature" class="flex-col text-center gap-[28px]"/>
             @endforeach
         </div>
     </x-container>

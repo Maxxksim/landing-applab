@@ -52,13 +52,13 @@
         <x-heading id="pricing" size="title-md" class="max-w-[571px] lg:mt-[174px]">Get awesome features, without
             extra charges
         </x-heading>
-        <x-sub-heading class="max-w-[634px] mt-[33px]">
+        <x-sub-heading class="max-w-[634px] mt-[30px]">
             The rise of mobile devices transforms the way we consume information entirely
             and the world's most elevant channels such as Facebook.
         </x-sub-heading>
 
         <div class="max-w-[283px] w-full flex border-2 border-plan-border
-          rounded-[29px] mt-[41px] mb-[19px] lg:mt-[82px] lg:mb-[39px] relative p-[3px]">
+          rounded-[29px] relative p-[3px] mt-[40px] mb-[20px] lg:mt-[78px] lg:mb-[39px]">
 
             <div class="absolute w-[136px] h-[48px] rounded-[29px] bg-accent
                  transition-transform duration-300 ease-in-out"
@@ -76,7 +76,7 @@
             </x-button>
         </div>
 
-        <div class="flex w-full flex-col items-center justify-center md:items-start gap-[40px] md:flex-row">
+        <div class="flex w-full flex-col items-center gap-[40px] justify-center md:items-start md:flex-row xlm:ml-[35px]">
             @foreach($plans as $plan)
                 <x-plan-card :plan="$plan"/>
             @endforeach

@@ -67,7 +67,7 @@
                  class="w-[12.39%]  {{ $clientPicture }} left-[7.9%] top-[46.35%]" loading="lazy">
 
             <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt="Client"
-                 class="w-[12.64%]  {{ $clientPicture }} left-[30.13%] top-[36.54%]" loading="lazy">
+                 class="w-[12.64%]  {{ $clientPicture }} left-[34.629%] top-[36.54%]" loading="lazy">
 
             <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt="Client"
                  class="w-[10.09%]  {{ $clientPicture }} left-[58.57%] top-[52.88%]" loading="lazy">
@@ -75,17 +75,18 @@
             <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
-        <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[76px] lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[153px]">
+        <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[75px]
+         lg:items-start lg:text-left lg:mr-[50px] xlm:mr-[100px] xlm:mt-[145px]">
             <x-heading id="testimonial" size="title-lg" class="max-w-[483px]">Meet Client Satisfaction
                 by using product
             </x-heading>
-            <x-sub-heading class="max-w-[474px] mt-[14px] xlm:mt-[28px]">The rise of mobile devices transforms the way
+            <x-sub-heading class="max-w-[490px] mt-[14px] xlm:mt-[24px]">The rise of mobile devices transforms the way
                 we consume.
                 elevant channels such as Facebook.
             </x-sub-heading>
 
 
-            <div class="w-full mt-[21px] max-w-[569px] overflow-hidden xlm:mt-[43px]">
+            <div class="w-full mt-[21px] max-w-[569px] overflow-hidden xlm:mt-[38px] ">
                 <div class="flex transition-transform duration-500 ease-out -translate-x-[calc(var(--slideIndex)*100%)]"
                      :style="{ '--slideIndex': slideIndex }">
                     @foreach($comments as $comment)
@@ -100,27 +101,27 @@
                                             class="w-[22px] h-[21px] text-gray-700"/>
                                 @endfor
                             </div>
-                            <x-heading level="3" size="card" class="mt-[15px] xlm:mt-[29px]">
+                            <x-heading level="3" size="card" class="mt-[15px] xlm:mt-[25px]">
                                 {{ $comment['title'] }}
                             </x-heading>
                             <x-sub-heading
-                                    class="max-w-[569px] hyphens-auto mb-[30px] mt-[16px] xlm:mt-[32px] xlm:mb-[50px]">
+                                    class="max-w-[569px] hyphens-auto mb-[30px] mt-[16px] xlm:mt-[25px] xlm:mb-[65px]">
                                 {{ $comment['text'] }}
                             </x-sub-heading>
                             <div class="flex gap-[30px] items-center  md:self-start mt-auto">
                                 <div class="max-w-[91px] max-h-[91px]">
                                     <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Commenter" loading="lazy">
                                 </div>
-                                <div class="flex flex-col text-lg gap-[7px] xlm:gap-[15px]">
-                                    <div class="font-semibold text-primary">{{ $comment['author']['name'] }}</div>
-                                    <div class="text-body">{{ $comment['author']['description'] }}</div>
+                                <div class="flex flex-col text-lg gap-[7px] xlm:gap-[3px]">
+                                    <div class="font-semibold text-primary text-base lg:text-lg">{{ $comment['author']['name'] }}</div>
+                                    <div class="text-body text-base lg:text-lg">{{ $comment['author']['description'] }}</div>
                                 </div>
                             </div>
                         </div>
                     @endforeach
                 </div>
             </div>
-            <div class="bottom-0 right-0 z-10 bg-white rounded-[25px] mt-[30px] md:mt-0 md:absolute self-center">
+            <div class="bottom-[10px] -right-[20px] z-10 bg-white rounded-[25px] mt-[30px] self-center md:mt-0 md:absolute">
                 <div class="flex gap-[10px] max-h-[50px] items-center">
                     <x-arrow-button aria-label="Previous testimonial" ::disabled="slideIndex === 0"
                                     ::class="slideIndex === 0 ? '{{ $notActiveBtn }}' : '{{ $activeBtn }}'"
