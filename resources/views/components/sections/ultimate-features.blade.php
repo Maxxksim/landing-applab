@@ -32,7 +32,7 @@
 <section class="flex flex-col lg:flex-row">
     <x-container class="relative flex flex-col items-center lg:items-start lg:flex-row">
 
-        <div class="flex flex-col mt-[50px] text-center items-center lg:items-stretch lg:text-left lg:ml-[110px] xlm:ml-[210px] lg:mt-[210px]">
+        <div class="flex flex-col mt-[50px] text-center items-center lg:items-stretch lg:text-left lg:ml-[55px] xlm:ml-[110px] xlm:ml-[210px] lg:mt-[210px]">
 
             <x-heading  size="title-md" class="max-w-[320px] ">Ultimate features
                 that we built
@@ -54,12 +54,12 @@
             <x-button class="mt-[55px] ml-[10px]">See all</x-button>
         </div>
     </x-container>
-    <div class="w-full ml-auto mt-[30px] lg:-ml-[50px] max-w-[720px] lg:mt-[123px] xlm:mt-[253px]">
-        <div class="relative w-full max-w-[720px] aspect-[720/806]">
-
+    <div class="w-full ml-auto mt-[30px] max-w-[720px]
+            lg:-ml-[25px] lg:mt-[253px] lg:h-[806px] lg:flex lg:items-center xml:-ml-[50px]">
+        <div class="relative w-full aspect-[720/806]">
             <div class="absolute top-0 right-0 w-[92.08%] aspect-[663/772]
-                    bg-[url('/resources/images/ultimate-features/phone-background.png')]
-                    bg-no-repeat bg-[length:100%_100%]">
+            bg-[url('/resources/images/ultimate-features/phone-background.png')]
+            bg-no-repeat bg-[length:100%_100%]">
             </div>
 
             <img class="absolute left-0 top-[12.03%] w-[63.61%] h-auto"
