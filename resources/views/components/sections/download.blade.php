@@ -1,6 +1,6 @@
 @php
     $resources = [
-        ['alt' => 'Download it on Google Play', 'image' => 'google-play.png'],
+        ['alt' => 'Get it on Google Play', 'image' => 'google-play.png'],
         ['alt' => 'Download it on App Store', 'image' => 'app-store.png'],
     ];
 @endphp
