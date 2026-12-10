@@ -37,7 +37,7 @@ Results of the project:
  - pictures with alt;
  - icons links, buttons without text, content icons with aria labels
  - pictures and icons are in SVG format except for those that could be to export only as raster images:    
- <b>&emsp;&emsp;&emsp;&emsp;&emsp;1. picture of figure's part for background in hero section;  
+ <b>&emsp;&emsp;&emsp;&emsp;&emsp;1. picture of figure's part for background and picture of phone in hero section;    
  &emsp;&emsp;&emsp;&emsp;&emsp;2. picture of phone in features section;  
  &emsp;&emsp;&emsp;&emsp;&emsp;3. all pictures in ultimate features section;  
  &emsp;&emsp;&emsp;&emsp;&emsp;4. all pictures in testimonial section;  

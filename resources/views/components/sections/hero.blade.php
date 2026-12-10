@@ -9,11 +9,11 @@
 
     <div class="absolute bottom-[160px] w-[788px] h-[630px]
                 bg-[url('../images/hero/background/figures2.png')]
-                bg-[length:100%_100%]"></div>
+                bg-[length:100%_100%] z-10"></div>
     <x-container class="relative flex flex-col items-center md:flex-row">
         <div class="relative z-10 flex flex-col text-center items-center mt-[150px]
         md:ml-[30px] md:mr-[55px] md:text-left md:block
-         lg:ml-[70px]  xlm:mt-[396px] xlm:max-w-[550px] xlm:self-start xlm:mr-[110px]">
+        lg:ml-[70px]  xlm:mt-[396px] xlm:max-w-[600px] xlm:self-start">
 
             <div class="flex items-center max-w-[280px] h-[35px] w-full rounded-[18px] bg-badge
             gap-[9px] md:min-w-[335px] lg:max-w-[362px]">
@@ -37,10 +37,10 @@
                 <x-link href="#" class="text-accent text-base text-center">Watch demo video</x-link>
             </div>
         </div>
-        <div class="flex justify-center items-center w-full max-w-[363px] aspect-[363/730] mb-[10px] mr-0 mt-[30px] lg:mt-[206px]
-         lg:mr-[50px] md:mt-[103px]  md:mr-[30px]  md:self-start md:mb-[66px]  drop-shadow-phone">
+        <div class="flex justify-center items-center w-full max-w-[446px] aspect-[446/816] mb-[10px] mr-0 mt-[30px] lg:mt-[165px]
+         md:mt-[103px] md:mr-[30px] md:self-start md:mb-[16px]  drop-shadow-phone">
             <img class="h-full w-full object-contain"
-                 src="{{ Vite::asset('resources/images/hero/phone.svg') }}"
+                 src="{{ Vite::asset('resources/images/hero/phone.png') }}"
                  alt="App screen is showing statistics">
         </div>
     </x-container>
