@@ -1,4 +1,4 @@
-<section x-data class="relative overflow-clip" id="home">
+<section x-data class="relative overflow-x-clip" id="home">
     <div class="absolute inset-x-0 bottom-0 h-[245px]
                 bg-[url('../images/hero/background/city.png')]
                 bg-[length:1600px_auto] bg-[position:center_bottom] bg-repeat-x"></div>
@@ -34,7 +34,7 @@
             </x-sub-heading>
             <div class="flex items-center md:gap-[27px] gap-[13px] mt-[40px]">
                 <x-button>Try for free</x-button>
-                <x-link href="#" class="text-accent text-base text-center">Watch demo video</x-link>
+                <x-link href="/demo-video" class="text-accent text-base text-center">Watch demo video</x-link>
             </div>
         </div>
         <div class="flex justify-center items-center w-full max-w-[446px] aspect-[446/816] mb-[10px] mr-0 mt-[30px] lg:mt-[165px]

@@ -54,25 +54,25 @@
                      alt="Map of the world"
                      class="w-full max-w-[823px] aspect-[823/502] object-contain" loading="lazy">
             </div>
-            <img src="{{ Vite::asset('resources/images/testimonial/client1.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client1.png') }}" alt=""
                  class="w-[7.29%] {{ $clientPicture }} left-[4.98%] top-[20.38%]" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client2.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client2.png') }}" alt=""
                  class="w-[8.63%]  {{ $clientPicture }} left-[31.71%] top-0" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client3.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client3.png') }}" alt=""
                  class="w-[7.05%]  {{ $clientPicture }} left-[74.24%] top-[8.85%]" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client4.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client4.png') }}" alt=""
                  class="w-[12.39%]  {{ $clientPicture }} left-[7.9%] top-[46.35%]" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client5.png') }}" alt=""
                  class="w-[12.64%]  {{ $clientPicture }} left-[34.629%] top-[36.54%]" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client6.png') }}" alt=""
                  class="w-[10.09%]  {{ $clientPicture }} left-[58.57%] top-[52.88%]" loading="lazy">
 
-            <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt="Client"
+            <img src="{{ Vite::asset('resources/images/testimonial/client7.png') }}" alt=""
                  class="w-[15.92%]  {{ $clientPicture }} left-[28.43%] bottom-0">
         </div>
         <div class="relative w-full min-w-0 max-w-[569px] mt-[30px] flex flex-col items-center text-center lg:mt-[75px]

@@ -25,6 +25,7 @@
             'trialLink' => [
                 'monthly' => null,
                 'annually' => 'Or Start a month trail',
+                'link' => '/trail/business-class',
                 ],
         ],
         [
@@ -42,6 +43,7 @@
             'trialLink' => [
                 'monthly' => 'Or Start 14 days trail',
                 'annually' => 'Or Start 14 days trail',
+                'link' => '/trail/pro-master'
             ],
         ],
     ];

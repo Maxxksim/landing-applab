@@ -25,11 +25,11 @@
 
 
 <section>
-    <x-container>
-        <div class="flex flex-col items-stretch lg:items-start lg:ml-[25px] lg:mr-[15px] xlm:ml-[55px]">
-            <div class="flex w-full gap-[30px] mt-[15px] text-center flex-col
-            xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px] items-center">
-                <x-heading size="title-lg" class="max-w-[430px] xlm:mr-[77px] lg:mr-[38px]">
+    <x-container class=" flex flex-col lg:items-center xlm:items-stretch">
+        <div class="flex flex-col  lg:ml-[20px] xlm:ml-[55px]">
+            <div class="flex gap-[30px] mt-[15px] text-center flex-col
+            xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px] items-center ">
+                <x-heading size="title-lg" class="max-w-[430px] mr-[34px] xlm:mr-[68px]">
                     Smart jackpots that
                     you may love this
                     anytime & anywhere
@@ -41,8 +41,8 @@
                     elevant channels such as Facebook.
                 </x-sub-heading>
             </div>
-            <div class="flex flex-col items-center text-center justify-center mt-[70px] gap-[60px]
-            lg:text-left lg:mt-[112px] lg:flex-row xlm:gap-[112px]">
+            <div class="flex flex-col items-center text-center  mt-[70px] gap-[60px] 
+            lg:text-left lg:mt-[112px] lg:flex-row xlm:gap-[112px] lg:items-stretch">
                 @foreach($features as $feature)
                     <x-feature-card :feature="$feature" class="flex-col lg:items-start gap-[30px]"/>
                 @endforeach

@@ -1,4 +1,4 @@
-@props(['comment' => [], $maxMark => 5])
+@props(['comment' => [], 'maxMark' => 5])
 
 <div class="grow-0 shrink-0 basis-full flex flex-col items-center lg:items-stretch">
     <div class="flex gap-[9px]" role="img" aria-label="Rated {{ $comment['mark'] ?? $maxMark }} out of {{ $maxMark }}">
@@ -20,10 +20,10 @@
     </x-sub-heading>
     <div class="flex gap-[30px] items-center  md:self-start mt-auto">
         <div class="max-w-[91px] max-h-[91px]">
-            <img src="{{ Vite::asset($comment['author']['image']) }}" alt="Commenter" loading="lazy">
+            <img src="{{ Vite::asset($comment['author']['image']) }}" alt="{{ $comment['author']['name'] ?? 'Full Name of author' }}" loading="lazy">
         </div>
         <div class="flex flex-col text-lg gap-[7px] xlm:gap-[3px]">
-            <div class="font-semibold text-primary text-base lg:text-lg">{{ $comment['author']['name'] ?? 'Full Name' }}</div>
+            <div class="font-semibold text-primary text-base lg:text-lg">{{ $comment['author']['name'] ?? 'Full Name of author' }}</div>
             <div class="text-body text-base lg:text-lg">{{ $comment['author']['description'] ?? 'description' }}</div>
         </div>
     </div>

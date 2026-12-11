@@ -19,6 +19,6 @@
     @endforeach
 
     @if($isHeader)
-        <x-link class="md:hidden">Try for free</x-link>
+        <x-link href="/trial" class="md:hidden">Try for free</x-link>
     @endif
 </nav>

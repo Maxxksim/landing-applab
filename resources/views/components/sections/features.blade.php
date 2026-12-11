@@ -32,18 +32,18 @@
 
 <section>
     <x-container max-w="max-w-[1330px]" class="flex flex-col items-center lg:flex-row lg:items-stretch lg:gap-[37px]">
-        <div class="max-w-fit w-full mt-[20px] lg:ml-[25px] lg:mx-0 lg:mt-[168px] lg:self-start xlm:ml-0">
-            <div class="relative w-full max-w-[608px] aspect-[672/839]">
-                <div class="absolute top-[23.84%] -left-[0.658%] w-full aspect-[608/576] bg-no-repeat bg-contain
-                bg-[url('/resources/images/features/ellipse1.svg')]"></div>
+        <div class="w-full max-w-[672px] lg:relative mt-[20px] lg:h-[885px] lg:-ml-[19px] lg:-mr-[20px] lg:mt-[126px] xlm:mt-[168px] lg:self-start xlm:-ml-[44px]">
+            <div class="relative w-full aspect-[672/885] lg:absolute lg:bottom-0 lg:left-0">
+                <div class="absolute top-[22.6%] left-[5.952%] w-[90.476%] aspect-[608/576] bg-no-repeat bg-contain
+        bg-[url('/resources/images/features/ellipse1.svg')]"></div>
 
-                <div class="absolute bottom-[6.56%] left-[4.272%] w-[59.87%] aspect-[364/362] bg-no-repeat bg-contain
-                bg-[url('/resources/images/features/ellipse2.svg')]"></div>
+                <div class="absolute bottom-[11.41%] left-[10.417%] w-[54.167%] aspect-[364/362] bg-no-repeat bg-contain
+        bg-[url('/resources/images/features/ellipse2.svg')]"></div>
 
-                <div class="absolute top-[20.26%] -left-[7.238%] w-[110.53%] aspect-[672/715] bg-no-repeat bg-contain
-                bg-[url('/resources/images/features/curved-line.svg')]"></div>
+                <div class="absolute bottom-0 left-0 w-full aspect-[672/715] bg-no-repeat bg-contain
+        bg-[url('/resources/images/features/curved-line.svg')]"></div>
 
-                <img class="relative block mx-auto w-[94.736%] aspect-[576/839] object-contain"
+                <img class="absolute top-0 left-[8.929%] w-[85.714%] aspect-[576/839] object-contain"
                      src="{{ Vite::asset('resources/images/features/phone.png') }}"
                      alt="Phone is showing the app's smart searching" loading="lazy">
             </div>

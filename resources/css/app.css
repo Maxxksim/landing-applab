@@ -9,7 +9,7 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Poppins', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
     'Segoe UI Symbol', 'Noto Color Emoji';
     --breakpoint-xs: 23.438rem;
     --breakpoint-xlm: 90rem;
@@ -21,7 +21,6 @@
     --color-star: #ffcc00;
     --color-footer: #09142e;
     --color-gold: #feaa25;
-
     --color-surface: #f5f7fa;
     --color-surface-muted: #eff3f8;
     --color-badge: #e2eaed;
@@ -30,6 +29,10 @@
     --color-divider: #e7e7e7;
     --color-divider-strong: #4b4a48;
     --color-disabled: #dee1e6;
+    --color-link-hover: var(--color-pink-500);
+    --color-accent-hover: var(--color-blue-500);
+    --color-accent-glow: var(--color-purple-300);
+    --color-star-empty: var(--color-gray-700);
 
     --color-tone-rose: #f55767;
     --color-tone-rose-soft: #ffecef;
@@ -40,6 +43,7 @@
     --color-tone-sandy: #fff6d3;
     --color-tone-sky: #eaf9ff;
     --color-tone-peach: #fdeee4;
+
 
     --shadow-plan: 4px 55px 62px 0 rgb(144 163 177 / 0.18);
     --drop-shadow-plan-top: -4px -55px 31px rgb(144 163 177 / 0.18);
