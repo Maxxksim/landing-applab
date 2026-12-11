@@ -1,7 +1,7 @@
 @php
     $resources = [
-        ['alt' => 'Get it on Google Play', 'image' => 'google-play.png'],
-        ['alt' => 'Download it on App Store', 'image' => 'app-store.png'],
+        ['alt' => 'Get it on Google Play', 'image' => 'google-play.png', 'link' => 'https://play.google.com/store/'],
+        ['alt' => 'Download it on App Store', 'image' => 'app-store.png', 'link' => 'https://www.apple.com/app-store/'],
     ];
 @endphp
 
@@ -18,11 +18,11 @@
             </x-sub-heading>
             <div class="flex gap-[30px] w-fit mt-[25px] md:mt-[45px] md:ml-[5px]">
                 @foreach($resources as $resource)
-                    <button class="cursor-pointer max-w-[185px] max-h-[55px] hover:scale-110 focus-visible:scale-[1.1]">
+                    <x-link href="{{ $resource['link'] }}" class="max-w-[185px] max-h-[55px] hover:scale-110 focus-visible:scale-[1.1]">
                         <img class="w-full h-auto"
                              src="{{ Vite::asset('resources/images/download/' . $resource['image']) }}"
                              alt="{{ $resource['alt'] }}" loading="lazy">
-                    </button>
+                    </x-link>
                 @endforeach
             </div>
         </div>
