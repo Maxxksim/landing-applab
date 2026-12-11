@@ -1,4 +1,4 @@
-@props(['comment' => [], $maxMark => 5])
+@props(['comment' => [], 'maxMark' => 5])
 
 <div class="grow-0 shrink-0 basis-full flex flex-col items-center lg:items-stretch">
     <div class="flex gap-[9px]" role="img" aria-label="Rated {{ $comment['mark'] ?? $maxMark }} out of {{ $maxMark }}">
