@@ -7,8 +7,8 @@
 
 <section class="overflow-x-clip">
     <x-container class="max-w-[1600px] relative flex flex-col lg:flex-row">
-        <div class="relative z-10 mt-[25px] md:mt-[50px] lg:ml-[50px] lg:pb-[320px] text-center flex flex-col items-center
-         lg:items-stretch lg:text-left xlm:ml-[195px] xlm:mt-[100px] xlm:pb-[161px]">
+        <div class="relative z-10 mt-[25px] md:mt-[50px] lg:ml-[15px] text-center flex flex-col items-center
+         lg:items-stretch lg:text-left xlm:ml-[195px] lg:mt-[7.0138%] lg:pb-[7.0138%] xlm:pb-[105px] xlm:mt-[101px]">
             <x-heading size="title-xl">
                Download our App now !
             </x-heading>
@@ -26,8 +26,11 @@
                 @endforeach
             </div>
         </div>
-        <div class="-mb-[min(60px,7.11%)] lg:mb-0 lg:absolute bg-[url('../images/download/background.svg')] max-w-[844px] aspect-[844/472] -right-[9px]
-         bottom-0 w-full bg-contain bg-center bg-no-repeat">
+        <div class="relative lg:absolute bottom-0 -right-[9px] w-full max-w-[844px]
+        lg:w-[min(844px,calc(100%_-_570px))] xlm:w-[min(844px,calc(100%_-_750px))]">
+            <div class="aspect-[844/472] -mb-[7.11%]
+                bg-[url('../images/download/background.svg')] bg-contain bg-center bg-no-repeat">
+            </div>
         </div>
     </x-container>
 </section>

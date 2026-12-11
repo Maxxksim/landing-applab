@@ -7,7 +7,7 @@
     ];
 @endphp
 
-<footer x-data class="bg-footer lg:-mt-[60px]">
+<footer x-data class="bg-footer">
     <x-container class="flex flex-col items-center">
         <x-logo variant="footer" class="mt-[23px] xs:mt-[57px] lg:mt-[115px]"/>
         <x-nav :is-header="false" class="text-white mt-[26px] md:mt-[40px] flex flex-col md:flex-row"/>

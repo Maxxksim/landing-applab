@@ -32,8 +32,8 @@
 
 <section>
     <x-container max-w="max-w-[1330px]" class="flex flex-col items-center lg:flex-row lg:items-stretch lg:gap-[37px]">
-        <div class="w-full max-w-[672px] mt-[20px] lg:-ml-[19px] lg:-mr-[20px] lg:mt-[168px] lg:self-start xlm:-ml-[44px]">
-            <div class="relative w-full aspect-[672/885]">
+        <div class="w-full max-w-[672px] lg:relative mt-[20px] lg:h-[885px] lg:-ml-[19px] lg:-mr-[20px] lg:mt-[126px] xlm:mt-[168px] lg:self-start xlm:-ml-[44px]">
+            <div class="relative w-full aspect-[672/885] lg:absolute lg:bottom-0 lg:left-0">
                 <div class="absolute top-[22.6%] left-[5.952%] w-[90.476%] aspect-[608/576] bg-no-repeat bg-contain
         bg-[url('/resources/images/features/ellipse1.svg')]"></div>
 

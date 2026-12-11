@@ -25,10 +25,10 @@
 
 
 <section>
-    <x-container>
-        <div class="flex flex-col xlm:items-stretch xml:items-start lg:items-center  lg:ml-[20px] xlm:ml-[40px]">
+    <x-container class=" flex flex-col lg:items-center xlm:items-stretch">
+        <div class="flex flex-col  lg:ml-[20px] xlm:ml-[55px]">
             <div class="flex gap-[30px] mt-[15px] text-center flex-col
-            xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px] items-center">
+            xs:mt-[60px] lg:flex-row lg:gap-0 lg:text-start lg:px-0 lg:mt-[113px] items-center ">
                 <x-heading size="title-lg" class="max-w-[430px] mr-[34px] xlm:mr-[68px]">
                     Smart jackpots that
                     you may love this
